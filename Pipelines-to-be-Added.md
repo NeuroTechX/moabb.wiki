@@ -1,0 +1,1 @@
+List of the Pipelines support to be added to MOABB -
