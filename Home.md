@@ -22,3 +22,10 @@ The main object of this page is to maintain a list of datasets to add in MOABB.
 |SEED|"A dataset collection for various purposes using EEG signals.SJTU Emotion EEG Dataset(SEED)"|[Link](http://bcmi.sjtu.edu.cn/~seed/index.html)|No|NA|Affective BCI|15|64|>10 Gb|Not Available|
 
 # Motor Imagery
+Motor Imagery Under Distraction - [Paper Link](https://www.frontiersin.org/articles/10.3389/fnins.2020.566147/full)
+
+Rapid Serial Visual Presentation (RSVP) - [Paper Link](https://www.frontiersin.org/articles/10.3389/fnins.2020.579469/full)
+
+Single stimulus location for two inputs: A combined SSVEP-based brain-computer interface - [Data Link](https://figshare.com/articles/dataset/Data_For_Single_stimulus_location_for_two_inputs_A_combined_SSVEP-based_brain-computer_interface/13066955)
+
+
