@@ -21,9 +21,10 @@
      - Morgan Hough: asking financial support from a company to support cloud computing time for processing data. Also computational power available to run evaluations soon.
      - New techniques in ML: evaluation on EEG
      - BCI society [meeting on ML](https://bcisociety.org/event/machine-learning-for-bci/), check for recording available online
-     - Adding support to affective computing, and emotion recognition, as more and more databases are available
+     - Adding support to affective computing, and emotion recognition, as more and more databases are available such as DEAP datasets or [GAMEEMO](https://data.mendeley.com/datasets/b3pn4kwpmn/1#__sid=js0)
   2. Code update:
      - Additional columns PR # 127: last review and merge
      - Learning curve on various trial number: cross validation first, select subset of trials (in percentage or in number of sample per classes), repeat multiple times (permutation)
   3. Issues
-     - Explain MOABB philosophy, regarding the idea to restrict the number of parameters to ease the comparison of algorithm. For example, the number of k-fold validation is set to 5 to avoid 
+     - Explain MOABB philosophy, regarding the idea to restrict the number of parameters to ease the comparison of algorithm. For example, the number of k-fold validation is set to 5 to ensure reproducible and accurate results.
+     - Divyesh: open a new discussion for cVEP paradigm, as there is [data available](https://www.kaggle.com/mindaffect/mindaffectbci)
