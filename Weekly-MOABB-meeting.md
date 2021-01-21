@@ -25,6 +25,8 @@
   2. Code update:
      - Additional columns PR # 127: last review and merge
      - Learning curve on various trial number: cross validation first, select subset of trials (in percentage or in number of sample per classes), repeat multiple times (permutation)
+     - open a PR on MNE for FTP download
   3. Issues
      - Explain MOABB philosophy, regarding the idea to restrict the number of parameters to ease the comparison of algorithm. For example, the number of k-fold validation is set to 5 to ensure reproducible and accurate results.
      - Divyesh: open a new discussion for cVEP paradigm, as there is [data available](https://www.kaggle.com/mindaffect/mindaffectbci)
+     - How to start contributing: adding examples and running some pipelines to contribute on the leaderboard
