@@ -20,4 +20,7 @@
   1. Open discussion: 
      - Morgan Hough: asking financial support from a company to support cloud computing time for processing data. Also computational power available to run evaluations soon.
      - New techniques in ML: evaluation on EEG
-  2. Code update
+     - BCI society [meeting on ML](https://bcisociety.org/event/machine-learning-for-bci/), check for recording available online
+  2. Code update:
+     - Additional columns PR # 127: last review and merge
+     - Learning curve on various trial number: cross validation first, select subset of trials (in percentage or in number of sample per classes), repeat multiple times (permutation)
