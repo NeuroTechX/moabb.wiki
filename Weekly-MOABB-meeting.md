@@ -1,6 +1,12 @@
 - Thursday 3rd December
 
 - Thursday 10th December
+  1. Open discussions:
+    - Making a leaderboard, publicly available on the wiki, as in paper with code. What process to report score? see [The Ladder](proceedings.mlr.press/v37/blum15.pdf) paper
+  2. Enhancements
+    - The [leaderboard page](https://github.com/NeuroTechX/moabb/wiki/Leaderboard-and-result-reports) is created on the wiki
+
+***
 
 - Thursday 14th January
   1. Blocking issues: 
@@ -13,15 +19,17 @@
     - Transfer learning: discussions in issue. 
   3. Open discussions:
     - Google summer of code
-    - Sebastien: run ML/autoML competitions, interest in transfer learning, few shot learning, cross-dataset, cross-hardware, cross-paradigm. Could be interesting to run a meta-learning challenge, in a RAMP like fashion maybe.
+    - Sebastien: run [ML/autoML competitions](https://competitions.codalab.org/competitions/26638), interest in transfer learning, few shot learning, cross-dataset, cross-hardware, cross-paradigm. Could be interesting to run a meta-learning challenge, in a [RAMP](https://ramp.studio/) like fashion maybe.
     - How to compare fairly different tasks, with different number of class, research questions close to meta-learning
+
+***
 
 - Thursday 21st January
   1. Open discussion: 
      - Morgan Hough: asking financial support from a company to support cloud computing time for processing data. Also computational power available to run evaluations soon.
      - New techniques in ML: evaluation on EEG
      - BCI society [meeting on ML](https://bcisociety.org/event/machine-learning-for-bci/), check for recording available online
-     - Adding support to affective computing, and emotion recognition, as more and more databases are available such as DEAP datasets or [GAMEEMO](https://data.mendeley.com/datasets/b3pn4kwpmn/1#__sid=js0)
+     - Adding support to affective computing, and emotion recognition, as more and more databases are available such as DEAP or [GAMEEMO](https://data.mendeley.com/datasets/b3pn4kwpmn/1#__sid=js0) datasets (with [GAMEEMO paper](https://digital-library.theiet.org/content/journals/10.1049/el.2020.2460))
   2. Code update:
      - Additional columns PR # 127: last review and merge
      - Learning curve on various trial number: cross validation first, select subset of trials (in percentage or in number of sample per classes), repeat multiple times (permutation)
