@@ -16,6 +16,10 @@ Single stimulus location for two inputs: A combined SSVEP-based brain-computer i
 |David Hubner's ERP dataset|Data from the ERP data for the paper "Learning from Label Proportions in Brain-Computer Interfaces". This method won the Graz BCI 2017 best paper award..|[Link](https://zenodo.org/record/192684#.WykGTDP-gkg)|Yes|[Link](https://github.com/DavidHuebner/Unsupervised-BCI-Matlab)|Event Related Potential|13|31|3 Gb in total|Creative Common|
 |Medicon 2019|"The dataset includes data from 15 participants, with 7 sessions each. It represents the complete EEG recordings of a feasibility clinical trial (clinical-trial ID: NCT02445625 — clinicaltrials.gov) that tested a P300-based Brain Computer Interface to train youngsters with Autism Spectrum Disorder to follow social cues (Amaral et. al, 2017; Amaral et al., 2018). A further description of the experimental setup and design can be found here - The competition dataset is divided into two parts: train and test sets. The train set is available with labels (the target object – out of the 8 different possibilities – for each block) for the contest participants to train their models. The test set is available without labels. The challenge is to predict the labels for each block of the test set. Within each session, the train set consists of 20 blocks and the test set consists of 50 blocks."|[Link](https://www.medicon2019.org/scientific-challenge/#sci_datasets)|Yes|NA|Event Related Potential|15|8|NA|Not Available|
 
+[Dataset of an EEG-based BCI experiment in Virtual Reality and on a Personal Computer](https://zenodo.org/record/2605205#.XR8x2eszapp)
+
+BEnchmark database Towards BCI Application [BETA Dataset](http://bci.med.tsinghua.edu.cn/download.html) , [Paper](https://pubmed.ncbi.nlm.nih.gov/32655358/)
+
 # Affective BCI
 | Name of the Dataset | Description | Link to Dataset | Direct Download | Link to Paper | Type of Paradigm | Number of Subjects | Number of Electrodes | Size of the Dataset | License |
 |-|-|-|-|-|-|-|-|-|-|
