@@ -31,6 +31,10 @@ Motor Imagery Under Distraction - [Paper Link](https://www.frontiersin.org/artic
 # Miscellaneous
 Rapid Serial Visual Presentation (RSVP) - [Paper Link](https://www.frontiersin.org/articles/10.3389/fnins.2020.579469/full)
 
+# Other Places to Look for Datasets
+Openlists for ElectrophysiologyData - [Link](https://github.com/openlists/ElectrophysiologyData)
+Another List of EEG datasets - [Link](https://github.com/meagmohit/EEG-Datasets)
+
 # Instructions to add Datasets
 Take a look at the [datasets folder](https://github.com/NeuroTechX/moabb/tree/master/moabb/datasets) for an example in the paradigm you seek to add a dataset in.
 Have a look at the [tutorial](https://github.com/NeuroTechX/moabb/blob/master/tutorials/tutorial_4_adding_a_dataset.py).
