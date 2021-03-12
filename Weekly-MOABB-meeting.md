@@ -2,25 +2,25 @@
 
 - Thursday 10th December
   1. Open discussions:
-    - Making a leaderboard, publicly available on the wiki, as in paper with code. What process to report score? see [The Ladder](proceedings.mlr.press/v37/blum15.pdf) paper
+     - Making a leaderboard, publicly available on the wiki, as in paper with code. What process to report score? see [The Ladder](proceedings.mlr.press/v37/blum15.pdf) paper
   2. Enhancements
-    - The [leaderboard page](https://github.com/NeuroTechX/moabb/wiki/Leaderboard-and-result-reports) is created on the wiki
+     - The [leaderboard page](https://github.com/NeuroTechX/moabb/wiki/Leaderboard-and-result-reports) is created on the wiki
 
 ***
 
 - Thursday 14th January
   1. Blocking issues: 
-    - update HDF5 requirement, https://docs.h5py.org/en/stable/whatsnew/3.0.html#breaking-changes-deprecations
-    - Pinning scikit-learn requirement because of PyRiemann, temporary fix, should be updated soon.
+     - update HDF5 requirement, https://docs.h5py.org/en/stable/whatsnew/3.0.html#breaking-changes-deprecations
+     - Pinning scikit-learn requirement because of PyRiemann, temporary fix, should be updated soon.
   2. Enhancements
-    - Adding SSVEP datasets: almost okay, 2 datasets ok. Need to update classes for MAMEM datasets (200+ electrodes)
-    - Additional information in results (PR #127): almost ok, need review
-    - Learning curve: evaluate accuracy while varying the number of trials. First draft.
-    - Transfer learning: discussions in issue. 
+     - Adding SSVEP datasets: almost okay, 2 datasets ok. Need to update classes for MAMEM datasets (200+ electrodes)
+     - Additional information in results (PR #127): almost ok, need review
+     - Learning curve: evaluate accuracy while varying the number of trials. First draft.
+     - Transfer learning: discussions in issue. 
   3. Open discussions:
-    - Google summer of code
-    - Sebastien: run [ML/autoML competitions](https://competitions.codalab.org/competitions/26638), interest in transfer learning, few shot learning, cross-dataset, cross-hardware, cross-paradigm. Could be interesting to run a meta-learning challenge, in a [RAMP](https://ramp.studio/) like fashion maybe.
-    - How to compare fairly different tasks, with different number of class, research questions close to meta-learning
+     - Google summer of code
+     - Sebastien: run [ML/autoML competitions](https://competitions.codalab.org/competitions/26638), interest in transfer learning, few shot learning, cross-dataset, cross-hardware, cross-paradigm. Could be interesting to run a meta-learning challenge, in a [RAMP](https://ramp.studio/) like fashion maybe.
+     - How to compare fairly different tasks, with different number of class, research questions close to meta-learning
 
 ***
 
@@ -51,15 +51,15 @@
 
 - Thursday 11th March
   1. Open discussion: 
-    - On [PR #132](https://github.com/NeuroTechX/moabb/pull/132), we discussed about how to compare different classifiers when the number of samples is different on different datasets. Should we ensure that the same number of trials is used for each dataset or does that make sense to compare just a proportion of the total number of trials. One interesting alternative is to measure the EEG recording time for training, and not the number of samples. While it could be computed simply for MI and SSVEP, this is much a challenge for P300 due to overlaping stimulation.
-    - A follow-up discussion on [issue #146](https://github.com/NeuroTechX/moabb/issues/146) regarding the use of `poetry` to handle dependencies and PyPi export. One major interest is that `poetry` takes care of the differences regarding dependencies for several plateform (linux, windows, osx). This is a important thing to ensure reproductibility. Also it is possible to handle separately dependencies for usage and for dev, as well as specific dependencies, like exotic libs or multiple choices.
-    - If we push MOABB on PyPi, using `poetry`, we will need to set up a guideline regarding version number. We will follow a [semantic versioning](https://semver.org/) scheme.
-    - We should discuss during next meeting how to handle datasets, having a distributed storage and a automated check, verifying that download url are up.
+     - On [PR #132](https://github.com/NeuroTechX/moabb/pull/132), we discussed about how to compare different classifiers when the number of samples is different on different datasets. Should we ensure that the same number of trials is used for each dataset or does that make sense to compare just a proportion of the total number of trials. One interesting alternative is to measure the EEG recording time for training, and not the number of samples. While it could be computed simply for MI and SSVEP, this is much a challenge for P300 due to overlaping stimulation.
+     - A follow-up discussion on [issue #146](https://github.com/NeuroTechX/moabb/issues/146) regarding the use of `poetry` to handle dependencies and PyPi export. One major interest is that `poetry` takes care of the differences regarding dependencies for several plateform (linux, windows, osx). This is a important thing to ensure reproductibility. Also it is possible to handle separately dependencies for usage and for dev, as well as specific dependencies, like exotic libs or multiple choices.
+     - If we push MOABB on PyPi, using `poetry`, we will need to set up a guideline regarding version number. We will follow a [semantic versioning](https://semver.org/) scheme.
+     - We should discuss during next meeting how to handle datasets, having a distributed storage and a automated check, verifying that download url are up.
   2. Code update:
-    - Following the pre-commit PR introducing black, we have now changed all the codebase to black formatting [PR #147](https://github.com/NeuroTechX/moabb/pull/147)
-    - Thanks to Mohammad Mostafa Farzan, we have corrected the [issue #138](https://github.com/NeuroTechX/moabb/pull/138) regarding h5py.
+     - Following the pre-commit PR introducing black, we have now changed all the codebase to black formatting [PR #147](https://github.com/NeuroTechX/moabb/pull/147)
+     - Thanks to Mohammad Mostafa Farzan, we have corrected the [issue #138](https://github.com/NeuroTechX/moabb/pull/138) regarding h5py.
   3. Issues:
-    - We have updated [issue #121](https://github.com/NeuroTechX/moabb/issues/121) about updating README page. The how to contribute section should mention that we use pre-commit with isort and black. 
-    - The documentation is not up to date and we should have a setup that allows to build it automatically.
-    - There are still configuration regarding old CI (TravisCI) and a universal flag (indicating python 2 and 3 compatibility) in `setup.cfg` that should be removed.
-    - We should correct the unit tests to allow a migration to python 3.8, as it work quite well with newer python version even if they are not officially supported.
+     - We have updated [issue #121](https://github.com/NeuroTechX/moabb/issues/121) about updating README page. The how to contribute section should mention that we use pre-commit with isort and black. 
+     - The documentation is not up to date and we should have a setup that allows to build it automatically.
+     - There are still configuration regarding old CI (TravisCI) and a universal flag (indicating python 2 and 3 compatibility) in `setup.cfg` that should be removed.
+     - We should correct the unit tests to allow a migration to python 3.8, as it work quite well with newer python version even if they are not officially supported.
