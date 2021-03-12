@@ -38,3 +38,28 @@
      - Explain MOABB philosophy, regarding the idea to restrict the number of parameters to ease the comparison of algorithm. For example, the number of k-fold validation is set to 5 to ensure reproducible and accurate results.
      - Divyesh: open a new discussion for cVEP paradigm, as there is [data available](https://www.kaggle.com/mindaffect/mindaffectbci)
      - How to start contributing: adding examples and running some pipelines to contribute on the leaderboard
+
+***
+
+- Thursday 4th February
+- Thursday 11th February
+- Thursday 18th February
+- Thursday 25th February
+- Thursday 4th March
+
+***
+
+- Thursday 11th March
+  1. Open discussion: 
+    - On [PR #132](https://github.com/NeuroTechX/moabb/pull/132), we discussed about how to compare different classifiers when the number of samples is different on different datasets. Should we ensure that the same number of trials is used for each dataset or does that make sense to compare just a proportion of the total number of trials. One interesting alternative is to measure the EEG recording time for training, and not the number of samples. While it could be computed simply for MI and SSVEP, this is much a challenge for P300 due to overlaping stimulation.
+    - A follow-up discussion on [issue #146](https://github.com/NeuroTechX/moabb/issues/146) regarding the use of `poetry` to handle dependencies and PyPi export. One major interest is that `poetry` takes care of the differences regarding dependencies for several plateform (linux, windows, osx). This is a important thing to ensure reproductibility. Also it is possible to handle separately dependencies for usage and for dev, as well as specific dependencies, like exotic libs or multiple choices.
+    - If we push MOABB on PyPi, using `poetry`, we will need to set up a guideline regarding version number. We will follow a [semantic versioning](https://semver.org/) scheme.
+    - We should discuss during next meeting how to handle datasets, having a distributed storage and a automated check, verifying that download url are up.
+  2. Code update:
+    - Following the pre-commit PR introducing black, we have now changed all the codebase to black formatting [PR #147](https://github.com/NeuroTechX/moabb/pull/147)
+    - Thanks to Mohammad Mostafa Farzan, we have corrected the [issue #138](https://github.com/NeuroTechX/moabb/pull/138) regarding h5py.
+  3. Issues:
+    - We have updated [issue #121](https://github.com/NeuroTechX/moabb/issues/121) about updating README page. The how to contribute section should mention that we use pre-commit with isort and black. 
+    - The documentation is not up to date and we should have a setup that allows to build it automatically.
+    - There are still configuration regarding old CI (TravisCI) and a universal flag (indicating python 2 and 3 compatibility) in `setup.cfg` that should be removed.
+    - We should correct the unit tests to allow a migration to python 3.8, as it work quite well with newer python version even if they are not officially supported.
