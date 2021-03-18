@@ -63,3 +63,18 @@
      - The documentation is not up to date and we should have a setup that allows to build it automatically.
      - There are still configuration regarding old CI (TravisCI) and a universal flag (indicating python 2 and 3 compatibility) in `setup.cfg` that should be removed.
      - We should correct the unit tests to allow a migration to python 3.8, as it work quite well with newer python version even if they are not officially supported.
+
+***
+
+- Thursday 18th March
+  1. Open discussion:
+    - We need to drop the strict requirement to python 3.6, this will be proposed in a PR coming quickly
+    - The [documentation is not updated anymore](https://github.com/NeuroTechX/moabb/issues/78) and we should set up a GH action to do this automatically. There is errors right now when building the docs that need to be addressed, related to example rendering. A commit for this proposed in [this PR](https://github.com/NeuroTechX/moabb/pull/139). We need to get in touch with Yannick to have the correct link to the documentation (www.neurotechx.com/moabb)
+  2. Code update:
+    - The [learning curve PR](https://github.com/NeuroTechX/moabb/pull/155) is almost ready to be merged. This will allows to test classifier pipelines to be tested on small number of examples
+    - There is still some changes to be made to finishing using black on all files, this is done in [PR #152](https://github.com/NeuroTechX/moabb/pull/152).
+    - A similar PR is made for prettier, a tool to ensure that yaml and markdown are formatted consistently. All these checks are done in pre-commit.
+    - The poetry PR will facilitate MOABB installation (by simplifying the upload on PyPi) and allows to separate dependencies for development tools. 
+  3. Issues:
+    - There is a problem with [Schirrmeister dataset](https://github.com/NeuroTechX/moabb/issues/153), the events are not handled correctly. 
+    - The code for adding [Lee2019](https://github.com/NeuroTechX/moabb/pull/139) should be rebased on latest master branch. The steps to install dev tools will be explained on the `contributing.md` page.
