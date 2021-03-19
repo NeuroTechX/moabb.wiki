@@ -1,6 +1,17 @@
-# Some papers using MOABB
+To cite MOABB, you could use the following paper:
+> Vinay Jayaram and Alexandre Barachant. ["MOABB: trustworthy algorithm benchmarking for BCIs."](http://iopscience.iop.org/article/10.1088/1741-2552/aadea0/meta) Journal of neural engineering 15.6 (2018): 066011. [DOI](https://doi.org/10.1088/1741-2552/aadea0)
 
-* Barachant and Vinay paper
-* Vinay's paper in NER
-* Rodrigues's papers ?
-* Chevallier's papers ?
+# Papers using MOABB
+
+## 2020
+* Xu, Jiachen, Moritz Grosse-Wentrup, and Vinay Jayaram. ["Tangent space spatial filters for interpretable and efficient Riemannian classification."](https://iopscience.iop.org/article/10.1088/1741-2552/ab839e) Journal of neural engineering 17.2 (2020): 026043. [DOI](https://doi.org/10.1088/1741-2552/ab839e)
+* Rodrigues, Pedro, Marco Congedo, and Christian Jutten. ["Dimensionality transcending: a method for merging BCI datasets with different dimensionalities."](https://hal.archives-ouvertes.fr/hal-02905045/file/TBME-02263-2019.R2-preprint.pdf) IEEE Transactions on Biomedical Engineering (2020). [DOI](https://doi.org/10.1109/TBME.2020.3010854)
+
+## 2019
+* Xu, Jiachen, Moritz Grosse-Wentrup, and Vinay Jayaram. ["Interpretable Riemannian classification in brain-computer interfacing."](https://diglib.tugraz.at/download.php?id=5d7f4bda30f41&location=browse) (2019). [DOI](https://doi.org/10.3217/978-3-85125-682-6-07)
+* Xu, Jiachen, Vinay Jayaram, Bernhard Schölkopf, Moritz Grosse-Wentrup. ["Feature extraction from the Hermitian manifold for Brain-Computer Interfaces."](https://ieeexplore.ieee.org/abstract/document/8717011) 2019 9th International IEEE/EMBS Conference on Neural Engineering (NER). IEEE, 2019. [DOI](https://doi.org/10.1109/NER.2019.8717011)
+* Congedo, Marco, Pedro Luiz Coelho Rodrigues, and Christian Jutten. ["The Riemannian minimum distance to means field classifier."](https://hal.archives-ouvertes.fr/hal-02315131/document) 8th Graz Brain-Computer Interface Conference 2019. 2019. [DOI](https://doi.org/10.3217/978-3-85125-682-6-07)
+
+## 2018
+* Rodrigues, Pedro Luiz Coelho, Christian Jutten, and Marco Congedo. ["Riemannian procrustes analysis: Transfer learning for brain–computer interfaces."](https://hal.archives-ouvertes.fr/hal-01971856/document) IEEE Transactions on Biomedical Engineering 66.8 (2018): 2390-2401. [DOI](https://doi.org/10.1109/TBME.2018.2889705)
+* Vinay Jayaram and Alexandre Barachant. ["MOABB: trustworthy algorithm benchmarking for BCIs."](http://iopscience.iop.org/article/10.1088/1741-2552/aadea0/meta) Journal of neural engineering 15.6 (2018): 066011. [DOI](https://doi.org/10.1088/1741-2552/aadea0)
