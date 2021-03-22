@@ -4,6 +4,7 @@ To cite MOABB, you could use the following paper:
 # Papers using MOABB
 
 ## 2020
+* Jan Sosulski, Jan-Philip Kemmer & Michael Tangermann [Improving Covariance Matrices Derived from Tiny Training Datasets for the Classification of Event-Related Potentials with Linear Discriminant Analysis](https://link.springer.com/content/pdf/10.1007/s12021-020-09501-8.pdf). Neuroinformatics (2020). [DOI](https://doi.org/10.1007/s12021-020-09501-8)
 * Xu, Jiachen, Moritz Grosse-Wentrup, and Vinay Jayaram. ["Tangent space spatial filters for interpretable and efficient Riemannian classification."](https://iopscience.iop.org/article/10.1088/1741-2552/ab839e) Journal of neural engineering 17.2 (2020): 026043. [DOI](https://doi.org/10.1088/1741-2552/ab839e)
 * Rodrigues, Pedro, Marco Congedo, and Christian Jutten. ["Dimensionality transcending: a method for merging BCI datasets with different dimensionalities."](https://hal.archives-ouvertes.fr/hal-02905045/file/TBME-02263-2019.R2-preprint.pdf) IEEE Transactions on Biomedical Engineering (2020). [DOI](https://doi.org/10.1109/TBME.2020.3010854)
 
