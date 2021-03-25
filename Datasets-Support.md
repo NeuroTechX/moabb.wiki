@@ -1,15 +1,39 @@
-Welcome to the MOABB wiki!
 
-The main object of this page is to maintain a list of datasets to add in MOABB. New contributors can start off by working on including one of these.
 
-# SSVEP
+The main object of this page is to maintain a list of datasets available in MOABB and those to add. 
+
+To add a dataset in MOABB:
+1. Indicate in this [issue]() the dataset that you want to include, 
+2. We validate the dataset (verifying the license, the type of data, etc) and add it to this section.
+3. Open a PR to add the dataset to MOABB!
+
+# Supported datasets
+
+## MI
+
+| Name | Description | Link | Download | Paper | Paradigm | Subjects | Electrodes | Classes | Size | License |
+|-|-|-|-|-|-|-|-|-|-| 
+
+## P300
+
+| Name | Description | Link | Download | Paper | Paradigm | Subjects | Electrodes | Classes | Size | License |
+|-|-|-|-|-|-|-|-|-|-| 
+
+## SSVEP
+
+| Name | Description | Link | Download | Paper | Paradigm | Subjects | Electrodes | Classes | Size | License |
+|-|-|-|-|-|-|-|-|-|-| 
+
+# Datasets to include
+
+## SSVEP
 | Name of the Dataset | Description | Link to Dataset | Direct Download | Link to Paper | Type of Paradigm | Number of Subjects | Number of Electrodes | Size of the Dataset | License |
 |-|-|-|-|-|-|-|-|-|-| 
 |Single-flicker online SSVEP BCI datset|4-class SSVEP|[Link](https://zenodo.org/record/580485)|Yes|[Link](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0178385)|SSVEP|12|32|5.8Gb|Creative Common|
 
 Single stimulus location for two inputs: A combined SSVEP-based brain-computer interface - [Data Link](https://figshare.com/articles/dataset/Data_For_Single_stimulus_location_for_two_inputs_A_combined_SSVEP-based_brain-computer_interface/13066955)
 
-# ERP
+## ERP
 | Name of the Dataset | Description | Link to Dataset | Direct Download | Link to Paper | Type of Paradigm | Number of Subjects | Number of Electrodes | Size of the Dataset | License |
 |-|-|-|-|-|-|-|-|-|-|
 |RSA EEG|72 different class of images presented for RSA with EEG|[Link](https://purl.stanford.edu/bq914sc3730)|Yes|[Link](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0135697)|Event Related Potential|10|128|3Gb|Creative Common|
@@ -20,15 +44,15 @@ Single stimulus location for two inputs: A combined SSVEP-based brain-computer i
 
 BEnchmark database Towards BCI Application [BETA Dataset](http://bci.med.tsinghua.edu.cn/download.html) , [Paper](https://pubmed.ncbi.nlm.nih.gov/32655358/)
 
-# Affective BCI
+## Affective BCI
 | Name of the Dataset | Description | Link to Dataset | Direct Download | Link to Paper | Type of Paradigm | Number of Subjects | Number of Electrodes | Size of the Dataset | License |
 |-|-|-|-|-|-|-|-|-|-|
 |SEED|"A dataset collection for various purposes using EEG signals.SJTU Emotion EEG Dataset(SEED)"|[Link](http://bcmi.sjtu.edu.cn/~seed/index.html)|No|NA|Affective BCI|15|64|>10 Gb|Not Available|
 
-# Motor Imagery
+## Motor Imagery
 Motor Imagery Under Distraction - [Paper Link](https://www.frontiersin.org/articles/10.3389/fnins.2020.566147/full)
 
-# Miscellaneous
+## Miscellaneous
 Rapid Serial Visual Presentation (RSVP) - [Paper Link](https://www.frontiersin.org/articles/10.3389/fnins.2020.579469/full)
 
 # Other Places to Look for Datasets
@@ -37,6 +61,7 @@ Openlists for ElectrophysiologyData - [Link](https://github.com/openlists/Electr
 Another List of EEG datasets - [Link](https://github.com/meagmohit/EEG-Datasets)
 
 # Instructions to add Datasets
+
 Take a look at the [datasets folder](https://github.com/NeuroTechX/moabb/tree/master/moabb/datasets) for an example in the paradigm you seek to add a dataset in.
 Have a look at the [tutorial](https://github.com/NeuroTechX/moabb/blob/master/tutorials/tutorial_4_adding_a_dataset.py).
 
