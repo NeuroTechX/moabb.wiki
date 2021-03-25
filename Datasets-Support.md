@@ -11,18 +11,25 @@ To add a dataset in MOABB:
 
 ## MI
 
-| Name | Description | Link | Download | Paper | Paradigm | Subjects | Electrodes | Classes | Size | License |
-|-|-|-|-|-|-|-|-|-|-| 
+| Name | Description | Link | Paper | Subjects | Electrodes | Classes | Size | License |
+|-|-|-|-|-|-|-|-|-|
+| ﻿AlexMI | [Alex MI](http://moabb.neurotechx.com/docs/generated/moabb.datasets.AlexMI.html#moabb.datasets.AlexMI) | [Zenodo](https://zenodo.org/record/806023/files/) | [1] | 8 | 16 | 2 | ? | ? |
+
+**References**     
+.. [1] Barachant, A., 2012. Commande robuste d'un effecteur par une
+       interface cerveau machine EEG asynchrone (Doctoral dissertation,
+       Université de Grenoble).
+       https://tel.archives-ouvertes.fr/tel-01196752
 
 ## P300
 
-| Name | Description | Link | Download | Paper | Paradigm | Subjects | Electrodes | Classes | Size | License |
-|-|-|-|-|-|-|-|-|-|-| 
+| Name | Description | Link | Paper | Subjects | Electrodes | Classes | Size | License |
+|-|-|-|-|-|-|-|-|-|
 
 ## SSVEP
 
-| Name | Description | Link | Download | Paper | Paradigm | Subjects | Electrodes | Classes | Size | License |
-|-|-|-|-|-|-|-|-|-|-| 
+| Name | Description | Link | Paper | Subjects | Electrodes | Classes | Size | License |
+|-|-|-|-|-|-|-|-|-|
 
 # Datasets to include
 
