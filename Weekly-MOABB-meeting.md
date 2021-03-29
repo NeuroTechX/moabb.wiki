@@ -78,3 +78,17 @@
   3. Issues:
     - There is a problem with [Schirrmeister dataset](https://github.com/NeuroTechX/moabb/issues/153), the events are not handled correctly. 
     - The code for adding [Lee2019](https://github.com/NeuroTechX/moabb/pull/139) should be rebased on latest master branch. The steps to install dev tools will be explained on the `contributing.md` page.
+
+***
+
+- Thursday 25th March
+  1. Open discussion:
+    - Host all data on distributed servers, using DVC. We need to identify the licence of each dataset.
+    - reduce computation, use fast-failed, make dev branch with only 3 OS and python 3.6 tests
+    - move toward pytorch integration: use a wrapper to serve dataset, with a loader
+  2. Code update:
+    - The PyPi version of MOABB is almost there! We could push the code and allows to install it with `pip install moabb`
+    - Any python version could work, for testing and for developing. The code have been tested against python-3.7. The versions between 3.6 and 3.9 are all tested in the CI.
+    - poetry allows to develop directly on the current branch, like `pip install -i` . or `python setup.py develop`. The only requirement is to run `poetry install`.
+  3. Issues:
+
