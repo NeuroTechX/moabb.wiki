@@ -1,51 +1,28 @@
-- Thursday 3rd December
-
-- Thursday 10th December
-  1. Open discussions:
-     - Making a leaderboard, publicly available on the wiki, as in paper with code. What process to report score? see [The Ladder](proceedings.mlr.press/v37/blum15.pdf) paper
-  2. Enhancements
-     - The [leaderboard page](https://github.com/NeuroTechX/moabb/wiki/Leaderboard-and-result-reports) is created on the wiki
-
-***
-
-- Thursday 14th January
-  1. Blocking issues: 
-     - update HDF5 requirement, https://docs.h5py.org/en/stable/whatsnew/3.0.html#breaking-changes-deprecations
-     - Pinning scikit-learn requirement because of PyRiemann, temporary fix, should be updated soon.
-  2. Enhancements
-     - Adding SSVEP datasets: almost okay, 2 datasets ok. Need to update classes for MAMEM datasets (200+ electrodes)
-     - Additional information in results (PR #127): almost ok, need review
-     - Learning curve: evaluate accuracy while varying the number of trials. First draft.
-     - Transfer learning: discussions in issue. 
-  3. Open discussions:
-     - Google summer of code
-     - Sebastien: run [ML/autoML competitions](https://competitions.codalab.org/competitions/26638), interest in transfer learning, few shot learning, cross-dataset, cross-hardware, cross-paradigm. Could be interesting to run a meta-learning challenge, in a [RAMP](https://ramp.studio/) like fashion maybe.
-     - How to compare fairly different tasks, with different number of class, research questions close to meta-learning
-
-***
-
-- Thursday 21st January
-  1. Open discussion: 
-     - Morgan Hough: asking financial support from a company to support cloud computing time for processing data. Also computational power available to run evaluations soon.
-     - New techniques in ML: evaluation on EEG
-     - BCI society [meeting on ML](https://bcisociety.org/event/machine-learning-for-bci/), check for recording available online
-     - Adding support to affective computing, and emotion recognition, as more and more databases are available such as DEAP or [GAMEEMO](https://data.mendeley.com/datasets/b3pn4kwpmn/1#__sid=js0) datasets (with [GAMEEMO paper](https://digital-library.theiet.org/content/journals/10.1049/el.2020.2460))
+- Thursday 25th March
+  1. Open discussion:
+    - Host all data on distributed servers, using DVC. We need to identify the licence of each dataset.
+    - reduce computation, use fast-failed, make dev branch with only 3 OS and python 3.6 tests
+    - move toward pytorch integration: use a wrapper to serve dataset, with a loader
   2. Code update:
-     - Additional columns PR # 127: last review and merge
-     - Learning curve on various trial number: cross validation first, select subset of trials (in percentage or in number of sample per classes), repeat multiple times (permutation)
-     - open a PR on MNE for FTP download
-  3. Issues
-     - Explain MOABB philosophy, regarding the idea to restrict the number of parameters to ease the comparison of algorithm. For example, the number of k-fold validation is set to 5 to ensure reproducible and accurate results.
-     - Divyesh: open a new discussion for cVEP paradigm, as there is [data available](https://www.kaggle.com/mindaffect/mindaffectbci)
-     - How to start contributing: adding examples and running some pipelines to contribute on the leaderboard
+    - The PyPi version of MOABB is almost there! We could push the code and allows to install it with `pip install moabb`
+    - Any python version could work, for testing and for developing. The code have been tested against python-3.7. The versions between 3.6 and 3.9 are all tested in the CI.
+    - poetry allows to develop directly on the current branch, like `pip install -i` . or `python setup.py develop`. The only requirement is to run `poetry install`.
+  3. Issues:
 
 ***
 
-- Thursday 4th February
-- Thursday 11th February
-- Thursday 18th February
-- Thursday 25th February
-- Thursday 4th March
+- Thursday 18th March
+  1. Open discussion:
+    - We need to drop the strict requirement to python 3.6, this will be proposed in a PR coming quickly
+    - The [documentation is not updated anymore](https://github.com/NeuroTechX/moabb/issues/78) and we should set up a GH action to do this automatically. There is errors right now when building the docs that need to be addressed, related to example rendering. A commit for this proposed in [this PR](https://github.com/NeuroTechX/moabb/pull/139). We need to get in touch with Yannick to have the correct link to the documentation (www.neurotechx.com/moabb)
+  2. Code update:
+    - The [learning curve PR](https://github.com/NeuroTechX/moabb/pull/155) is almost ready to be merged. This will allows to test classifier pipelines to be tested on small number of examples
+    - There is still some changes to be made to finishing using black on all files, this is done in [PR #152](https://github.com/NeuroTechX/moabb/pull/152).
+    - A similar PR is made for prettier, a tool to ensure that yaml and markdown are formatted consistently. All these checks are done in pre-commit.
+    - The poetry PR will facilitate MOABB installation (by simplifying the upload on PyPi) and allows to separate dependencies for development tools. 
+  3. Issues:
+    - There is a problem with [Schirrmeister dataset](https://github.com/NeuroTechX/moabb/issues/153), the events are not handled correctly. 
+    - The code for adding [Lee2019](https://github.com/NeuroTechX/moabb/pull/139) should be rebased on latest master branch. The steps to install dev tools will be explained on the `contributing.md` page.
 
 ***
 
@@ -66,29 +43,52 @@
 
 ***
 
-- Thursday 18th March
-  1. Open discussion:
-    - We need to drop the strict requirement to python 3.6, this will be proposed in a PR coming quickly
-    - The [documentation is not updated anymore](https://github.com/NeuroTechX/moabb/issues/78) and we should set up a GH action to do this automatically. There is errors right now when building the docs that need to be addressed, related to example rendering. A commit for this proposed in [this PR](https://github.com/NeuroTechX/moabb/pull/139). We need to get in touch with Yannick to have the correct link to the documentation (www.neurotechx.com/moabb)
-  2. Code update:
-    - The [learning curve PR](https://github.com/NeuroTechX/moabb/pull/155) is almost ready to be merged. This will allows to test classifier pipelines to be tested on small number of examples
-    - There is still some changes to be made to finishing using black on all files, this is done in [PR #152](https://github.com/NeuroTechX/moabb/pull/152).
-    - A similar PR is made for prettier, a tool to ensure that yaml and markdown are formatted consistently. All these checks are done in pre-commit.
-    - The poetry PR will facilitate MOABB installation (by simplifying the upload on PyPi) and allows to separate dependencies for development tools. 
-  3. Issues:
-    - There is a problem with [Schirrmeister dataset](https://github.com/NeuroTechX/moabb/issues/153), the events are not handled correctly. 
-    - The code for adding [Lee2019](https://github.com/NeuroTechX/moabb/pull/139) should be rebased on latest master branch. The steps to install dev tools will be explained on the `contributing.md` page.
+- Thursday 4th March
+- Thursday 25th February
+- Thursday 18th February
+- Thursday 11th February
+- Thursday 4th February
 
 ***
 
-- Thursday 25th March
-  1. Open discussion:
-    - Host all data on distributed servers, using DVC. We need to identify the licence of each dataset.
-    - reduce computation, use fast-failed, make dev branch with only 3 OS and python 3.6 tests
-    - move toward pytorch integration: use a wrapper to serve dataset, with a loader
+- Thursday 21st January
+  1. Open discussion: 
+     - Morgan Hough: asking financial support from a company to support cloud computing time for processing data. Also computational power available to run evaluations soon.
+     - New techniques in ML: evaluation on EEG
+     - BCI society [meeting on ML](https://bcisociety.org/event/machine-learning-for-bci/), check for recording available online
+     - Adding support to affective computing, and emotion recognition, as more and more databases are available such as DEAP or [GAMEEMO](https://data.mendeley.com/datasets/b3pn4kwpmn/1#__sid=js0) datasets (with [GAMEEMO paper](https://digital-library.theiet.org/content/journals/10.1049/el.2020.2460))
   2. Code update:
-    - The PyPi version of MOABB is almost there! We could push the code and allows to install it with `pip install moabb`
-    - Any python version could work, for testing and for developing. The code have been tested against python-3.7. The versions between 3.6 and 3.9 are all tested in the CI.
-    - poetry allows to develop directly on the current branch, like `pip install -i` . or `python setup.py develop`. The only requirement is to run `poetry install`.
-  3. Issues:
+     - Additional columns PR # 127: last review and merge
+     - Learning curve on various trial number: cross validation first, select subset of trials (in percentage or in number of sample per classes), repeat multiple times (permutation)
+     - open a PR on MNE for FTP download
+  3. Issues
+     - Explain MOABB philosophy, regarding the idea to restrict the number of parameters to ease the comparison of algorithm. For example, the number of k-fold validation is set to 5 to ensure reproducible and accurate results.
+     - Divyesh: open a new discussion for cVEP paradigm, as there is [data available](https://www.kaggle.com/mindaffect/mindaffectbci)
+     - How to start contributing: adding examples and running some pipelines to contribute on the leaderboard
+
+***
+
+- Thursday 14th January
+  1. Blocking issues: 
+     - update HDF5 requirement, https://docs.h5py.org/en/stable/whatsnew/3.0.html#breaking-changes-deprecations
+     - Pinning scikit-learn requirement because of PyRiemann, temporary fix, should be updated soon.
+  2. Enhancements
+     - Adding SSVEP datasets: almost okay, 2 datasets ok. Need to update classes for MAMEM datasets (200+ electrodes)
+     - Additional information in results (PR #127): almost ok, need review
+     - Learning curve: evaluate accuracy while varying the number of trials. First draft.
+     - Transfer learning: discussions in issue. 
+  3. Open discussions:
+     - Google summer of code
+     - Sebastien: run [ML/autoML competitions](https://competitions.codalab.org/competitions/26638), interest in transfer learning, few shot learning, cross-dataset, cross-hardware, cross-paradigm. Could be interesting to run a meta-learning challenge, in a [RAMP](https://ramp.studio/) like fashion maybe.
+     - How to compare fairly different tasks, with different number of class, research questions close to meta-learning
+
+***
+
+- Thursday 3rd December
+
+- Thursday 10th December
+  1. Open discussions:
+     - Making a leaderboard, publicly available on the wiki, as in paper with code. What process to report score? see [The Ladder](proceedings.mlr.press/v37/blum15.pdf) paper
+  2. Enhancements
+     - The [leaderboard page](https://github.com/NeuroTechX/moabb/wiki/Leaderboard-and-result-reports) is created on the wiki
 
