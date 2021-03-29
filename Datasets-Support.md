@@ -33,6 +33,8 @@ To add a dataset in MOABB:
 
 # Datasets to include
 
+Add the Lee dataset for SSVEP and ERP, currently only the MI is merged.
+
 ## SSVEP
 | Name of the Dataset | Description | Link to Dataset | Direct Download | Link to Paper | Type of Paradigm | Number of Subjects | Number of Electrodes | Size of the Dataset | License |
 |-|-|-|-|-|-|-|-|-|-| 
