@@ -1,3 +1,15 @@
+- Thursday 1st April
+  1. Open discussion:
+    - Dev branch
+    - Doc generation
+  2. Code update:
+    - colorlog removal
+    - test all python branch
+    - adding Neiry P300 dataset and Lee MI dataset
+  3. Issues:
+    - 
+***
+
 - Thursday 25th March
   1. Open discussion:
     - Host all data on distributed servers, using DVC. We need to identify the licence of each dataset.
