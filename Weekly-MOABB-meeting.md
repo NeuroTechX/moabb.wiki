@@ -2,6 +2,7 @@
   1. Open discussion:
     - Dev branch
     - Doc generation
+    - Github actions failures 
   2. Code update:
     - colorlog removal
     - test all python branch
