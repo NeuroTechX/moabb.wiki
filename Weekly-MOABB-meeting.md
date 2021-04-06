@@ -1,14 +1,17 @@
 - Thursday 1st April
   1. Open discussion:
-    - Dev branch
-    - Doc generation
-    - Github actions failures 
+    - Dev branch: discussion is going on [here](https://github.com/NeuroTechX/moabb/issues/166). For now, we could stay with the [Feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow). To have less testing during PR, we could trigger only heavy tests for [release](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#onevent_nametypes), using release candidates to test if everything is good. The documentation is not ready yet to be included in the release triggered events, but it should be part of it as soon as the build process is good.
+    - Doc generation: wfdb silently fails and the doc fail to build.
+    - Github actions failures are mainly related to [Github internal error](https://www.githubstatus.com/history) and are not specific to our test workflow.
   2. Code update:
-    - colorlog removal
+    - MOABB is on PyPi!
+    - colorlog removal, to have minimal dependencies
     - test all python branch
     - adding Neiry P300 dataset and Lee MI dataset
   3. Issues:
-    - 
+    - [Correctly tag the log](https://github.com/NeuroTechX/moabb/pull/177)
+
+
 ***
 
 - Thursday 25th March
