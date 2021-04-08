@@ -1,3 +1,14 @@
+- Thursday 8th April
+  1. Open discussion:
+    - How to `pip install -e moabb` with poetry? It should work directly when using `poetry install`, that is it creates a file in site-packages that points moabb toward local install path. We could make some tests to see if this local install works across environments.
+    - About `wfdb`, while it could be useful to access all physionet datasets, there is a problem with slient errors during download. We have contacted Spiridon Nikolopoulos, to ask if we could help him to update files available on figshare. He agrees, so we could have a access to individual .mat files for each subject. This will allows to remove the wfdb dependency for MAMEM dataset.
+  2. Code update:
+    - 
+  3. Issues:
+
+***
+
+
 - Thursday 1st April
   1. Open discussion:
     - Dev branch: discussion is going on [here](https://github.com/NeuroTechX/moabb/issues/166). For now, we could stay with the [Feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow). To have less testing during PR, we could trigger only heavy tests for [release](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#onevent_nametypes), using release candidates to test if everything is good. The documentation is not ready yet to be included in the release triggered events, but it should be part of it as soon as the build process is good.
@@ -10,7 +21,6 @@
     - adding Neiry P300 dataset and Lee MI dataset
   3. Issues:
     - [Correctly tag the log](https://github.com/NeuroTechX/moabb/pull/177)
-
 
 ***
 
