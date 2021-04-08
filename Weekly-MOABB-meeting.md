@@ -1,10 +1,19 @@
 - Thursday 8th April
   1. Open discussion:
     - How to `pip install -e moabb` with poetry? It should work directly when using `poetry install`, that is it creates a file in site-packages that points moabb toward local install path. We could make some tests to see if this local install works across environments.
-    - About `wfdb`, while it could be useful to access all physionet datasets, there is a problem with slient errors during download. We have contacted Spiridon Nikolopoulos, to ask if we could help him to update files available on figshare. He agrees, so we could have a access to individual .mat files for each subject. This will allows to remove the wfdb dependency for MAMEM dataset.
+    - About `wfdb`, while it could be useful to access all physionet datasets, there is a problem with silent errors during download. We have contacted Spiridon Nikolopoulos, to ask if we could help him to update files available on figshare. He agrees, so we could have a access to individual .mat files for each subject. This will allows to remove the wfdb dependency for MAMEM dataset.
+    - We could add some checks to make a clear error when the dataset are not download correctly: if metadata is empty on [this line](https://github.com/NeuroTechX/moabb/blob/73d9a1e01f9d63c423fa855fb517b398d7e3cfc8/moabb/paradigms/base.py#L262), we could raise a meaningful error.
+    - Add support for different conditions, for example MI paradigm in normal and stressful conditions, or ERP with one virtual keyboard layout or another. A specific evaluation, based on different condition, could be proposed by Jan.
+    - Add support to return raw MNE signal, as well as epochs or numpy arrays. This could be useful for pipelines that need access to complete raw and to specific epochs. Jan want to propose a PR for this. 
+    - It is also possible to return access to raw numpy, to speed up loading dataset bypassing MNE preprocessing.
+    - Vlad investigates DVC to store datasets in several places. There is a problem when using Google Drive to host a copy of the data, that requires lots of permission to work. This is a important and large update, that require to change the dataset class and we need to ensure that the API is still valid.
+    - MOABB: flexibility or enforcing a common framework.
   2. Code update:
-    - 
+    - The [learning curves](https://github.com/NeuroTechX/moabb/pull/155) are now available, along with examples
+    - An [error on the log](https://github.com/NeuroTechX/moabb/pull/177) has been corrected
   3. Issues:
+
+
 
 ***
 
