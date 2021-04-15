@@ -1,4 +1,4 @@
-- Thursday 8th April
+- Thursday 15th April
   1. Open discussion:
      - How to use poetry and install MOABB without `pip install -e`. How works pre-commit and black
      - The semantic versioning and the milestones that we could set for the next release
@@ -7,6 +7,7 @@
      - version of MOABB is now available with `moabb.__version__` in python console
   3. Issues:
 
+***
 
 - Thursday 8th April
   1. Open discussion:
@@ -23,10 +24,7 @@
     - An [error on the log](https://github.com/NeuroTechX/moabb/pull/177) has been corrected
   3. Issues:
 
-
-
 ***
-
 
 - Thursday 1st April
   1. Open discussion:
