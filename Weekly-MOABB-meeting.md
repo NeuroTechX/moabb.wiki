@@ -1,5 +1,15 @@
 - Thursday 8th April
   1. Open discussion:
+     - How to use poetry and install MOABB without `pip install -e`. How works pre-commit and black
+     - The semantic versioning and the milestones that we could set for the next release
+     - Update wiki pages about the datasets (before generating them automatically
+  2. Code update:
+     - version of MOABB is now available with `moabb.__version__` in python console
+  3. Issues:
+
+
+- Thursday 8th April
+  1. Open discussion:
     - How to `pip install -e moabb` with poetry? It should work directly when using `poetry install`, that is it creates a file in site-packages that points moabb toward local install path. We could make some tests to see if this local install works across environments.
     - About `wfdb`, while it could be useful to access all physionet datasets, there is a problem with silent errors during download. We have contacted Spiridon Nikolopoulos, to ask if we could help him to update files available on figshare. He agrees, so we could have a access to individual .mat files for each subject. This will allows to remove the wfdb dependency for MAMEM dataset.
     - We could add some checks to make a clear error when the dataset are not download correctly: if metadata is empty on [this line](https://github.com/NeuroTechX/moabb/blob/73d9a1e01f9d63c423fa855fb517b398d7e3cfc8/moabb/paradigms/base.py#L262), we could raise a meaningful error.
