@@ -11,9 +11,9 @@ To add a dataset in MOABB:
 
 ## MI
 
-| Name | Description | Link | Paper | Subjects | Electrodes | Classes | Size | License |
+| Name | Description | Link | Paper | Subjects | Electrodes | Classes | Sessions | Size | License |
 |-|-|-|-|-|-|-|-|-|
-| ﻿AlexMI | [Alex MI](http://moabb.neurotechx.com/docs/generated/moabb.datasets.AlexMI.html#moabb.datasets.AlexMI) | [Zenodo](https://zenodo.org/record/806023/files/) | [1] | 8 | 16 | 2 | ? | ? |
+| ﻿AlexMI | [Alex MI](http://moabb.neurotechx.com/docs/generated/moabb.datasets.AlexMI.html#moabb.datasets.AlexMI) | [Zenodo](https://zenodo.org/record/806023/files/) | [1] | 8 | 16 | 2 | 1 | ? | ? |
 
 **References**     
 .. [1] Barachant, A., 2012. Commande robuste d'un effecteur par une
@@ -23,12 +23,12 @@ To add a dataset in MOABB:
 
 ## P300
 
-| Name | Description | Link | Paper | Subjects | Electrodes | Classes | Size | License |
+| Name | Description | Link | Paper | Subjects | Electrodes | Classes | Sessions | Size | License |
 |-|-|-|-|-|-|-|-|-|
 
 ## SSVEP
 
-| Name | Description | Link | Paper | Subjects | Electrodes | Classes | Size | License |
+| Name | Description | Link | Paper | Subjects | Electrodes | Classes | Sessions | Size | License |
 |-|-|-|-|-|-|-|-|-|
 
 # Datasets to include
