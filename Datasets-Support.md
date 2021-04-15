@@ -9,10 +9,10 @@ To add a dataset in MOABB:
 
 # Supported datasets
 
-## MI
+## Motor Imagery
 
 | Name | Description | Link | Paper | Subjects | Electrodes | Classes | Sessions | Size | License |
-|-|-|-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|-|-|-|
 | ﻿AlexMI | [Alex MI](http://moabb.neurotechx.com/docs/generated/moabb.datasets.AlexMI.html#moabb.datasets.AlexMI) | [Zenodo](https://zenodo.org/record/806023/files/) | [1] | 8 | 16 | 2 | 1 | ? | ? |
 
 **References**     
@@ -24,12 +24,12 @@ To add a dataset in MOABB:
 ## P300
 
 | Name | Description | Link | Paper | Subjects | Electrodes | Classes | Sessions | Size | License |
-|-|-|-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|-|-|-|
 
 ## SSVEP
 
 | Name | Description | Link | Paper | Subjects | Electrodes | Classes | Sessions | Size | License |
-|-|-|-|-|-|-|-|-|-|
+|-|-|-|-|-|-|-|-|-|-|
 
 # Datasets to include
 
