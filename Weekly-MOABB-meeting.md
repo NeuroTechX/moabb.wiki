@@ -1,8 +1,16 @@
 - Wednesday 2nd June
   1. Open discussion:
-     - use data sanity check, see #184. Jan already generated all the plot for P300 datasets, but it is too large (150 MB). Right now, it is a Python script that load the data through MOABB and generates the plots. To share those plot files, we could use another Github repo or a Figshare/Zenodo repo.
+     - Use a data sanity check, see #184. Jan already generated all the plot for P300 datasets, but it is too large (150 MB). Right now, it is a Python script that load the data through MOABB and generates the plots. To share those plot files, we could use another Github repo or a Figshare/Zenodo repo. We could upload the butterfly plots, the joint map and the min-max distribution. Share also information about dataset in a CSV file
+     - We could make a describe/info method for dataset that summarize information for all subjects.
+     - There is a problem in dataset BNCI 2014-009, the EEG values are 10x larger than normal.
+     - For downloading dataset, it could be useful to show a progress bar, see https://github.com/mne-tools/mne-python/tree/main/mne/externals
+     - Data competition https://www.neuroergonomicsconference.um.ifi.lmu.de/pbci/ and https://beetl.ai/
+     - run script to generate data to share visualization of dataset score, statistical significance and average score 
   2. Code update:
-     - 
+     - MNE support in evaluation
+     - test update
+     - download dataset is now independant from WFDB and MNE, we have our own code using Pooch
+     - support for figshare
   3. Issues:
 
 ***
