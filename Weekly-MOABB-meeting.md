@@ -1,3 +1,12 @@
+- Wednesday 2nd June
+  1. Open discussion:
+     - use data sanity check, see #184. Jan already generated all the plot for P300 datasets, but it is too large (150 MB). Right now, it is a Python script that load the data through MOABB and generates the plots. To share those plot files, we could use another Github repo or a Figshare/Zenodo repo.
+  2. Code update:
+     - 
+  3. Issues:
+
+***
+
 - Thursday 15th April
   1. Open discussion:
      - How to use poetry and install MOABB without `pip install -e`. How works pre-commit and black
