@@ -1,16 +1,17 @@
 - Wednesday 2nd June
   1. Open discussion:
-     - Use a data sanity check, see #184. Jan already generated all the plot for P300 datasets, but it is too large (150 MB). Right now, it is a Python script that load the data through MOABB and generates the plots. To share those plot files, we could use another Github repo or a Figshare/Zenodo repo. We could upload the butterfly plots, the joint map and the min-max distribution. Share also information about dataset in a CSV file
+     - Use a data sanity check, see [#184](https://github.com/NeuroTechX/moabb/issues/184). Jan already generated all the plot for P300 datasets, but it is too large (150 MB). Right now, it is a Python script that load the data through MOABB and generates the plots. To share those plot files, we could use another Github repo or a Figshare/Zenodo repo. We could upload the butterfly plots, the joint map and the min-max distribution. It is also possible to extract and share the information about all datasets in a CSV file.
      - We could make a describe/info method for dataset that summarize information for all subjects.
      - There is a problem in dataset BNCI 2014-009, the EEG values are 10x larger than normal.
-     - For downloading dataset, it could be useful to show a progress bar, see https://github.com/mne-tools/mne-python/tree/main/mne/externals
-     - Data competition https://www.neuroergonomicsconference.um.ifi.lmu.de/pbci/ and https://beetl.ai/
-     - run script to generate data to share visualization of dataset score, statistical significance and average score 
+     - When downloading datasets, it could be useful to show a progress bar. It is possible to use TQDM, there is a easy integration with Pooch but this means adding another dependency. It is possible to avoid this by following something like MNE, see the [external libs](https://github.com/mne-tools/mne-python/tree/main/mne/externals).
+     - There are two data competition, one on [passive BCI](https://www.neuroergonomicsconference.um.ifi.lmu.de/pbci/) in the neuroergonomics conference and one on [transfer learning](https://beetl.ai/) in NeurIPS. The latter rely directly on MOABB.
+     - Divyesh will set up an environment on a private server to run a MOABB script that generate evaluations and allows to share the pipeline scores on all datasets, including statistical significance and average score.
   2. Code update:
-     - MNE support in evaluation
-     - test update
-     - download dataset is now independant from WFDB and MNE, we have our own code using Pooch
-     - support for figshare
+     - MNE is now supported in evaluation, so pipelines could take MNE Epoch as input. See [PR #192](https://github.com/NeuroTechX/moabb/pull/192)
+     - All the unit tests have been updated, for a better coverage, but we still need to set up a coverage estimation.
+     - The dependency to WFDB is now removed (see [PR #188](https://github.com/NeuroTechX/moabb/pull/188)) 
+     - We now have an independent code to download dataset, that does not depend on MNE, as they indicated they do not plan to support this functionality. Our own code relies on Pooch and is now used for downloading all dataset. It could work in HTTP, HTTPS, FTP and SFTP, solving some issues when data were available on an FTP server. 
+     - There is now an advanced support for downloading data from [Figshare](https://figshare.com/), which allows to get the file listing of a dataset and download only the specific files (e.g. EEG files and not PDF)
   3. Issues:
 
 ***
@@ -29,12 +30,12 @@
 - Thursday 8th April
   1. Open discussion:
     - How to `pip install -e moabb` with poetry? It should work directly when using `poetry install`, that is it creates a file in site-packages that points moabb toward local install path. We could make some tests to see if this local install works across environments.
-    - About `wfdb`, while it could be useful to access all physionet datasets, there is a problem with silent errors during download. We have contacted Spiridon Nikolopoulos, to ask if we could help him to update files available on figshare. He agrees, so we could have a access to individual .mat files for each subject. This will allows to remove the wfdb dependency for MAMEM dataset.
-    - We could add some checks to make a clear error when the dataset are not download correctly: if metadata is empty on [this line](https://github.com/NeuroTechX/moabb/blob/73d9a1e01f9d63c423fa855fb517b398d7e3cfc8/moabb/paradigms/base.py#L262), we could raise a meaningful error.
-    - Add support for different conditions, for example MI paradigm in normal and stressful conditions, or ERP with one virtual keyboard layout or another. A specific evaluation, based on different condition, could be proposed by Jan.
-    - Add support to return raw MNE signal, as well as epochs or numpy arrays. This could be useful for pipelines that need access to complete raw and to specific epochs. Jan want to propose a PR for this. 
+    - About `wfdb`, while it could be useful to access all physionet datasets, there is a problem with silent errors during download. We have contacted Spiridon Nikolopoulos, to ask if we could help him to update files available on figshare. He agrees, so we could have an access to individual .mat files for each subject. This will allow to remove the wfdb dependency for MAMEM dataset.
+    - We could add some checks to make a clear error when the datasets are not downloaded correctly: if metadata is empty on [this line](https://github.com/NeuroTechX/moabb/blob/73d9a1e01f9d63c423fa855fb517b398d7e3cfc8/moabb/paradigms/base.py#L262), we could raise a meaningful error.
+    - Add support for different conditions, for example MI paradigm in normal and stressful conditions, or ERP with one virtual keyboard layout or another. A specific evaluation, based on different conditions, could be proposed by Jan.
+    - Add support to return raw MNE signal, as well as epochs or numpy arrays. This could be useful for pipelines that need access to complete raw and to specific epochs. Jan wants to propose a PR for this. 
     - It is also possible to return access to raw numpy, to speed up loading dataset bypassing MNE preprocessing.
-    - Vlad investigates DVC to store datasets in several places. There is a problem when using Google Drive to host a copy of the data, that requires lots of permission to work. This is a important and large update, that require to change the dataset class and we need to ensure that the API is still valid.
+    - Vlad investigates DVC to store datasets in several places. There is a problem when using Google Drive to host a copy of the data, which requires lots of permission to work. This is an important and large update, which requires to change the dataset class and we need to ensure that the API is still valid.
     - MOABB: flexibility or enforcing a common framework.
   2. Code update:
     - The [learning curves](https://github.com/NeuroTechX/moabb/pull/155) are now available, along with examples
