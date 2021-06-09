@@ -153,3 +153,6 @@
   2. Enhancements
      - The [leaderboard page](https://github.com/NeuroTechX/moabb/wiki/Leaderboard-and-result-reports) is created on the wiki
 
+***
+
+Some notes on previous discussions are available here : https://hackmd.io/adgvNhWOTbOUw2LwK1sWVg
