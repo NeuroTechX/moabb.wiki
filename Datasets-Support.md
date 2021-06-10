@@ -3,7 +3,7 @@
 The main object of this page is to maintain a list of datasets available in MOABB and those to add. 
 
 To add a dataset in MOABB:
-1. Indicate in this [issue]() the dataset that you want to include, 
+1. Indicate in this [issue](https://github.com/NeuroTechX/moabb/issues/1) the dataset that you want to include, 
 2. We validate the dataset (verifying the license, the type of data, etc) and add it to this section.
 3. Open a PR to add the dataset to MOABB!
 
