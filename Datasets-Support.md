@@ -21,7 +21,9 @@ TODO: add number of trial per class
 | [BNCI2014002](http://moabb.neurotechx.com/docs/generated/moabb.datasets.BNCI2014002.html#moabb.datasets.BNCI2014002) | [BNCI](http://bnci-horizon-2020.eu/database/data-sets) | [BME](https://doi.org/10.1515/bmt-2014-0117) | 15 | 15 | 2 (rh, feet) | 80 | 5s | 512Hz | 1 | 848M | ? |
 | [BNCI2014004](http://moabb.neurotechx.com/docs/generated/moabb.datasets.BNCI2014004.html#moabb.datasets.BNCI2014004) | [BNCI](http://bnci-horizon-2020.eu/database/data-sets) | [TNSRE](https://doi.org/10.1109/TNSRE.2007.906956) | 10  | 3 | 2 (lh, rh) | 360 | 4.5s | 250Hz | 5 | 456M | ? |
 | [BNCI2015001](http://moabb.neurotechx.com/docs/generated/moabb.datasets.BNCI2015001.html#moabb.datasets.BNCI2015001) | [BNCI](http://bnci-horizon-2020.eu/database/data-sets) | [TNSRE](https://doi.org/10.1109/TNSRE.2012.2189584) | 13 | 13 | 2 (rh, feet) | 200 | 5s | 512Hz| 2 | 1.8G | ? |
-| [BNCI2015004](http://moabb.neurotechx.com/docs/generated/moabb.datasets.BNCI2015004.html#moabb.datasets.BNCI2015004)|
+| [BNCI2015004](http://moabb.neurotechx.com/docs/generated/moabb.datasets.BNCI2015004.html#moabb.datasets.BNCI2015004) | [BNCI](http://bnci-horizon-2020.eu/database/data-sets) | [PLoS](https://doi.org/10.1371/journal.pone.0123727) | 10 | 30 | 5 (rh, feet, navigation, subtraction, word_ass) | 80 | 7s | 256Hz | 2 | 1.7G | ? |
+| [Cho2017](http://moabb.neurotechx.com/docs/generated/moabb.datasets.Cho2017.html#moabb.datasets.Cho2017) | [GigaDb](ftp://parrot.genomics.cn/gigadb/pub/10.5524/100001_101000/100295/mat_data/) | [GigaScience](https://doi.org/10.1093/gigascience/gix034) | 53 | 64 | 2 (lh, rh) | 100 | 3s | 512Hz | 1 | 9.4G | ? |
+
 
 ## P300
 
