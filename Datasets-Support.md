@@ -7,19 +7,21 @@ To add a dataset in MOABB:
 2. We validate the dataset (verifying the license, the type of data, etc) and add it to this section.
 3. Open a PR to add the dataset to MOABB!
 
+
 # Supported datasets
+
+TODO: add number of trial per class
 
 ## Motor Imagery
 
-| Name | Description | Link | Paper | Subjects | Electrodes | Classes | Sessions | Size | License |
-|-|-|-|-|-|-|-|-|-|-|
-| ﻿AlexMI | [Alex MI](http://moabb.neurotechx.com/docs/generated/moabb.datasets.AlexMI.html#moabb.datasets.AlexMI) | [Zenodo](https://zenodo.org/record/806023/files/) | [1] | 8 | 16 | 2 | 1 | ? | ? |
-
-**References**     
-.. [1] Barachant, A., 2012. Commande robuste d'un effecteur par une
-       interface cerveau machine EEG asynchrone (Doctoral dissertation,
-       Université de Grenoble).
-       https://tel.archives-ouvertes.fr/tel-01196752
+| Name | Link | Paper | #Subj | #Chan | #Classes | #Trials / class | Trials length | Sampling rate | #Sessions | Size | License |
+|-|-|-|-|-|-|-|-|-|-|-|-|
+| ﻿[Alex MI](http://moabb.neurotechx.com/docs/generated/moabb.datasets.AlexMI.html#moabb.datasets.AlexMI) | [Zenodo](https://zenodo.org/record/806023/files/) | [PhD](https://tel.archives-ouvertes.fr/tel-01196752) | 8 | 16 | 3 (rh, feet, rest) | 20 | 3s | 512Hz | 1 | 133M | ? |
+| [BNCI2014001](http://moabb.neurotechx.com/docs/generated/moabb.datasets.BNCI2014001.html#moabb.datasets.BNCI2014001) | [BNCI](http://bnci-horizon-2020.eu/database/data-sets) | [Frontiers](https://doi.org/10.3389/fnins.2012.00055) | 10 | 22 | 2 (rh,lh) | 144 | 4s | 250Hz | 2 | 744 Mo | ? |
+| [BNCI2014002](http://moabb.neurotechx.com/docs/generated/moabb.datasets.BNCI2014002.html#moabb.datasets.BNCI2014002) | [BNCI](http://bnci-horizon-2020.eu/database/data-sets) | [BME](https://doi.org/10.1515/bmt-2014-0117) | 15 | 15 | 2 (rh, feet) | 80 | 5s | 512Hz | 1 | 848M | ? |
+| [BNCI2014004](http://moabb.neurotechx.com/docs/generated/moabb.datasets.BNCI2014004.html#moabb.datasets.BNCI2014004) | [BNCI](http://bnci-horizon-2020.eu/database/data-sets) | [TNSRE](https://doi.org/10.1109/TNSRE.2007.906956) | 10  | 3 | 2 (lh, rh) | 360 | 4.5s | 250Hz | 5 | 456M | ? |
+| [BNCI2015001](http://moabb.neurotechx.com/docs/generated/moabb.datasets.BNCI2015001.html#moabb.datasets.BNCI2015001) | [BNCI](http://bnci-horizon-2020.eu/database/data-sets) | [TNSRE](https://doi.org/10.1109/TNSRE.2012.2189584) | 13 | 13 | 2 (rh, feet) | 200 | 5s | 512Hz| 2 | 1.8G | ? |
+| [BNCI2015004](http://moabb.neurotechx.com/docs/generated/moabb.datasets.BNCI2015004.html#moabb.datasets.BNCI2015004)|
 
 ## P300
 
