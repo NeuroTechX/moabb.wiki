@@ -37,7 +37,7 @@ TODO: add number of trial per class
 
 # Datasets to include
 
-Add the Lee dataset for SSVEP and ERP, currently only the MI is merged. (http://gigadb.org/dataset/100542)
+To complete
 
 ## SSVEP
 | Name of the Dataset | Description | Link to Dataset | Direct Download | Link to Paper | Type of Paradigm | Number of Subjects | Number of Electrodes | Size of the Dataset | License |
