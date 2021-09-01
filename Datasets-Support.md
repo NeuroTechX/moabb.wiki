@@ -31,7 +31,7 @@ TODO: add number of trial per class
 | [Shin2017A](http://moabb.neurotechx.com/docs/generated/moabb.datasets.Shin2017A.html) | [web](http://doc.ml.tu-berlin.de/hBCI) | [TNSRE](https://doi.org/10.1109/TNSRE.2016.2628057) | 29 | 30 | 2 (lh, rh) | 30 | 10s | 200Hz | 3 | 5.9G | ? | includes fNIRS recording | 
 | [Shin2017B](http://moabb.neurotechx.com/docs/generated/moabb.datasets.Shin2017B.html) | [web](http://doc.ml.tu-berlin.de/hBCI) | [TNSRE](https://doi.org/10.1109/TNSRE.2016.2628057) | 29 | 30 | 2 (substraction, rest) | 30 | 10s | 200Hz | 3 | 5.9G | ? | mental arithmetics, includes fNIRS recording | 
 | [Weibo2014](http://moabb.neurotechx.com/docs/generated/moabb.datasets.Weibo2014.html) | [web](https://dataverse.harvard.edu/api/access/datafile/2499178) | [PLoS](https://doi.org/10.1371/journal.pone.0114853) | 10 | 60 | 7 (lh, rh, hands, feet, left_hand_right_foot, right_hand_left_foot, rest) | 80 | 4s | 200Hz | 1 | 4.1G | ? |
-| [Zhou2016](http://moabb.neurotechx.com/docs/generated/moabb.datasets.Zhou2016.html) | [Figshare](https://ndownloader.figshare.com/files/3662952} | [PLoS](https://doi.org/10.1371/journal.pone.0162657) | 4 | 14 | 3 (lh, rh, feet) | 160 | 5 | 250Hz | 3 | 177M | ? |
+| [Zhou2016](http://moabb.neurotechx.com/docs/generated/moabb.datasets.Zhou2016.html) | [Figshare](https://ndownloader.figshare.com/files/3662952) | [PLoS](https://doi.org/10.1371/journal.pone.0162657) | 4 | 14 | 3 (lh, rh, feet) | 160 | 5 | 250Hz | 3 | 177M | ? |
 
 For Ofner2017, classes are : "right_elbow_flexion", "right_elbow_extension", "right_supination", "right_pronation", "right_hand_close", "right_hand_open", "rest"
 
