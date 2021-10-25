@@ -38,8 +38,10 @@ For Ofner2017, classes are : "right_elbow_flexion", "right_elbow_extension", "ri
 
 ## P300
 
-| Name | Description | Link | Paper | Subjects | Electrodes | Classes | Sessions | Size | License |
-|-|-|-|-|-|-|-|-|-|-|
+| Name | Link | Paper | #Subj | #Chan | #Trials / class | Trials length | Sampling rate | #Sessions | Size | License | Remarks |
+|-|-|-|-|-|-|-|-|-|-|-|-|
+| [BNCI2014008](https://neurotechx.github.io/moabb/generated/moabb.datasets.BNCI2014008.html) | [BNCI](http://bnci-horizon-2020.eu/database/data-sets) | [Frontiers](https://doi.org/10.3389/fnhum.2013.00732) | 8 | 3500 NT / 700 T | 1s | 256Hz | 1 | 165M | ? |
+
 
 ## SSVEP
 
