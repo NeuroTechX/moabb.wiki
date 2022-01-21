@@ -5,7 +5,7 @@ To cite MOABB, you could use the following paper:
 To explore academic works that cite/use MOABB you can check out the Connected Papers [Link](https://www.connectedpapers.com/main/dab6a458a6ba999607c08679464b6a930ff283b9/MOABB-Trustworthy-algorithm-benchmarking-for-BCIs/graph)
 
 ## 2021
-* Matthijs Pals, Rafael J. Pérez Belizón, Nicolas Berberich, Stefan K. Ehrlich, John Nassour & Gordon Cheng. [Demonstrating the Viability of Mapping Deep Learning Based EEG Decoders to Spiking Networks on Low-powered Neuromorphic Chips](https://ieeexplore.ieee.org/abstract/document/9629621), IEEE Engineering in Medicine & Biology Society (EMBC). [DOI](https://doi.org/10.1109/EMBC46164.2021.9629621)
+* Matthijs Pals, Rafael J. Pérez Belizón, Nicolas Berberich, Stefan K. Ehrlich, John Nassour & Gordon Cheng. ["Demonstrating the Viability of Mapping Deep Learning Based EEG Decoders to Spiking Networks on Low-powered Neuromorphic Chips"](https://ieeexplore.ieee.org/abstract/document/9629621), IEEE Engineering in Medicine & Biology Society (EMBC). [DOI](https://doi.org/10.1109/EMBC46164.2021.9629621)
 
 ## 2020
 * Jan Sosulski, Jan-Philip Kemmer & Michael Tangermann [Improving Covariance Matrices Derived from Tiny Training Datasets for the Classification of Event-Related Potentials with Linear Discriminant Analysis](https://link.springer.com/content/pdf/10.1007/s12021-020-09501-8.pdf). Neuroinformatics (2020). [DOI](https://doi.org/10.1007/s12021-020-09501-8)
