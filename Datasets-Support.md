@@ -54,6 +54,10 @@ For Ofner2017, classes are : "right_elbow_flexion", "right_elbow_extension", "ri
 | Name | Description | Link | Paper | Subjects | Electrodes | Classes | Sessions | Size | License |
 |-|-|-|-|-|-|-|-|-|-|
 
+| Name | Link | Paper | #Subj | #Chan | #Trials / class | Trials length | Sampling rate | #Sessions | Size | License | Remarks |
+|-|-|-|-|-|-|-|-|-|-|-|-|
+| [Lee2019_SSVEP](https://neurotechx.github.io/moabb/generated/moabb.datasets.Lee2019_SSVEP.html) | [?](https://zenodo.org/record/806023/files/) | [?](https://hal.archives-ouvertes.fr/hal-00641412) | 24 | 16 | 3200 NT / 640 T | 1s | 512Hz | 1 | 7.2G | ? |
+
 # Datasets to include
 
 To complete
