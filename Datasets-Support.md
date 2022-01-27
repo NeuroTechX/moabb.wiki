@@ -45,8 +45,8 @@ For Ofner2017, classes are : "right_elbow_flexion", "right_elbow_extension", "ri
 | [BNCI2015003](https://neurotechx.github.io/moabb/generated/moabb.datasets.BNCI2015003.html) | [BNCI](http://bnci-horizon-2020.eu/database/data-sets) | [NL](https://doi.org/10.1016/j.neulet.2009.06.045) | 10 | 8 | 5250 NT / 150 T | 0.8s | 256Hz | 1 | 53M | ? |
 | [DemonsP300](https://neurotechx.github.io/moabb/generated/moabb.datasets.DemonsP300.html) | [gin](https://gin.g-node.org/v-goncharenko/neiry-demons/raw/master/nery_demons_dataset.zip) | [arXiv](https://arxiv.org/abs/2005.02251) | 60 | 8 | 935 NT / 50 T | 1s | 500Hz | 1 | 812M | ? |
 | [EPFLP300](https://neurotechx.github.io/moabb/generated/moabb.datasets.EPFLP300.html) | [web](http://documents.epfl.ch/groups/m/mm/mmspg/www/BCI/p300/) | [JNM](https://doi.org/10.1016/j.jneumeth.2007.03.005) | 8 | 32 | 2753 NT / 551 T | 1s | 2048Hz | 4 | 4.3G | ? |
-| [Lee2019_ERP](https://neurotechx.github.io/moabb/generated/moabb.datasets.Lee2019_ERP.html) | [ftp](ftp://parrot.genomics.cn/gigadb/pub/10.5524/100001_101000/100542/) | [GIgaScience](https://doi.org/10.1093/gigascience/giz002) | 54 | 8 | 6900 NT / 1380 T | 1s | 256Hz | 2 | 86G | ? |
-| [bi2013a](https://neurotechx.github.io/moabb/generated/moabb.datasets.bi2013a.html) | [zenodo](https://zenodo.org/record/806023/files/) | [HAL](https://hal.archives-ouvertes.fr/hal-00641412) | 24 | 8 | 3200 NT / 640 T | 1s | 256Hz | 1 | 7.2G | ? |
+| [Lee2019_ERP](https://neurotechx.github.io/moabb/generated/moabb.datasets.Lee2019_ERP.html) | [ftp](ftp://parrot.genomics.cn/gigadb/pub/10.5524/100001_101000/100542/) | [GIgaScience](https://doi.org/10.1093/gigascience/giz002) | 54 | 62 | 6900 NT / 1380 T | 1s | 1000Hz | 2 | 86G | ? |
+| [bi2013a](https://neurotechx.github.io/moabb/generated/moabb.datasets.bi2013a.html) | [zenodo](https://zenodo.org/record/806023/files/) | [HAL](https://hal.archives-ouvertes.fr/hal-00641412) | 24 | 16 | 3200 NT / 640 T | 1s | 512Hz | 1 | 7.2G | ? |
 
 
 ## SSVEP
