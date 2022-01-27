@@ -41,6 +41,12 @@ For Ofner2017, classes are : "right_elbow_flexion", "right_elbow_extension", "ri
 | Name | Link | Paper | #Subj | #Chan | #Trials / class | Trials length | Sampling rate | #Sessions | Size | License | Remarks |
 |-|-|-|-|-|-|-|-|-|-|-|-|
 | [BNCI2014008](https://neurotechx.github.io/moabb/generated/moabb.datasets.BNCI2014008.html) | [BNCI](http://bnci-horizon-2020.eu/database/data-sets) | [Frontiers](https://doi.org/10.3389/fnhum.2013.00732) | 8 | 8 | 3500 NT / 700 T | 1s | 256Hz | 1 | 165M | ? |
+| [BNCI2014009](https://neurotechx.github.io/moabb/generated/moabb.datasets.BNCI2014009.html) | [BNCI](http://bnci-horizon-2020.eu/database/data-sets) | [?](https://some.journal.com) | 10 | 8 | 1440 NT / 288 T | 0.8s | 256Hz | 3 | ? | ? |
+| [BNCI2015003](https://neurotechx.github.io/moabb/generated/moabb.datasets.BNCI2015003.html) | [BNCI](http://bnci-horizon-2020.eu/database/data-sets) | [?](https://some.journal.com) | 10 | 8 | 5250 NT / 150 T | 0.8s | 256Hz | 1 | ? | ? |
+| [DemonsP300](https://neurotechx.github.io/moabb/generated/moabb.datasets.DemonsP300.html) | [?](http://some.dataset.com) | [?](https://some.journal.com) | 60 | 8 | 935 NT / 50 T | 1s | 256Hz | 1 | ? | ? |
+| [EPFLP300](https://neurotechx.github.io/moabb/generated/moabb.datasets.EPFLP300.html) | [?](http://some.dataset.com) | [?](https://some.journal.com) | 8 | 8 | 2753 NT / 551 T | 1s | 256Hz | 4 | ? | ? |
+| [Lee2019_ERP](https://neurotechx.github.io/moabb/generated/moabb.datasets.Lee2019_ERP.html) | [?](http://some.dataset.com) | [?](https://some.journal.com) | 54 | 8 | 6900 NT / 1380 T | 1s | 256Hz | 2 | ? | ? |
+| [bi2013a](https://neurotechx.github.io/moabb/generated/moabb.datasets.bi2013a.html) | [?](http://some.dataset.com) | [?](https://some.journal.com) | 24 | 8 | 3200 NT / 640 T | 1s | 256Hz | 1 | ? | ? |
 
 
 ## SSVEP
