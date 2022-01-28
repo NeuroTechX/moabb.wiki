@@ -45,18 +45,22 @@ For Ofner2017, classes are : "right_elbow_flexion", "right_elbow_extension", "ri
 | [BNCI2015003](https://neurotechx.github.io/moabb/generated/moabb.datasets.BNCI2015003.html) | [BNCI](http://bnci-horizon-2020.eu/database/data-sets) | [NL](https://doi.org/10.1016/j.neulet.2009.06.045) | 10 | 8 | 1500 NT / 300 T | 0.8s | 256Hz | 1 | 53M | ? |
 | [DemonsP300](https://neurotechx.github.io/moabb/generated/moabb.datasets.DemonsP300.html) | [gin](https://gin.g-node.org/v-goncharenko/neiry-demons/raw/master/nery_demons_dataset.zip) | [arXiv](https://arxiv.org/abs/2005.02251) | 60 | 8 | 935 NT / 50 T | 1s | 500Hz | 1 | 812M | ? |
 | [EPFLP300](https://neurotechx.github.io/moabb/generated/moabb.datasets.EPFLP300.html) | [web](http://documents.epfl.ch/groups/m/mm/mmspg/www/BCI/p300/) | [JNM](https://doi.org/10.1016/j.jneumeth.2007.03.005) | 8 | 32 | 2753 NT / 551 T | 1s | 2048Hz | 4 | 4.3G | ? |
-| [Lee2019_ERP](https://neurotechx.github.io/moabb/generated/moabb.datasets.Lee2019_ERP.html) | [ftp](ftp://parrot.genomics.cn/gigadb/pub/10.5524/100001_101000/100542/) | [GIgaScience](https://doi.org/10.1093/gigascience/giz002) | 54 | 62 | 6900 NT / 1380 T | 1s | 1000Hz | 2 | 86G | ? |
+| [Lee2019_ERP](https://neurotechx.github.io/moabb/generated/moabb.datasets.Lee2019_ERP.html) | [ftp](ftp://parrot.genomics.cn/gigadb/pub/10.5524/100001_101000/100542/) | [GigaScience](https://doi.org/10.1093/gigascience/giz002) | 54 | 62 | 6900 NT / 1380 T | 1s | 1000Hz | 2 | 86G | ? |
 | [bi2013a](https://neurotechx.github.io/moabb/generated/moabb.datasets.bi2013a.html) | [zenodo](https://zenodo.org/record/806023/files/) | [HAL](https://hal.archives-ouvertes.fr/hal-00641412) | 24 | 16 | 3200 NT / 640 T | 1s | 512Hz | 1 | 7.2G | ? |
 
 
 ## SSVEP
 
-| Name | Description | Link | Paper | Subjects | Electrodes | Classes | Sessions | Size | License |
-|-|-|-|-|-|-|-|-|-|-|
+| Name | Link | Paper | #Subj | #Chan | #Classes | #Trials / class | Trials length | Sampling rate | #Sessions | Size | License | Remarks |
+|-|-|-|-|-|-|-|-|-|-|-|-|-|
+| [Lee2019_SSVEP](https://neurotechx.github.io/moabb/generated/moabb.datasets.Lee2019_SSVEP.html) | [ftp](ftp://parrot.genomics.cn/gigadb/pub/10.5524/100001_101000/100542/) | [GigaScience](https://doi.org/10.1093/gigascience/giz002) | 24 | 16 | 4 (5.45, 6.67, 8.57, 12Hz) | 25 | 1s | 1000Hz | 1 | 60G | ? |
+| [MAMEM1](https://neurotechx.github.io/moabb/generated/moabb.datasets.MAMEM1.html) | [figshare](https://figshare.com/articles/dataset/MAMEM_EEG_SSVEP_Dataset_I_256_channels_11_subjects_5_frequencies_/2068677) | [arXiv](http://arxiv.org/abs/1602.00904) | 10 | 256 | 5 (6.66, 7.5, 8.57, 10, 12Hz) | 12-15 | 3s | 250Hz | 1 | 5.5G | ? |
+| [MAMEM2](https://neurotechx.github.io/moabb/generated/moabb.datasets.MAMEM2.html) | [figshare](https://figshare.com/articles/dataset/MAMEM_EEG_SSVEP_Dataset_II_256_channels_11_subjects_5_frequencies_presented_simultaneously_/3153409) | [arXiv](http://arxiv.org/abs/1602.00904) | 10 | 256 | 5 (6.66, 7.5, 8.57, 10, 12Hz) | 20-30 | 3s | 250Hz | 1 | 4.9G | ? |
+| [MAMEM3](https://neurotechx.github.io/moabb/generated/moabb.datasets.MAMEM3.html) | [figshare](https://figshare.com/articles/dataset/MAMEM_EEG_SSVEP_Dataset_III_14_channels_11_subjects_5_frequencies_presented_simultaneously_/3413851) | [arXiv](http://arxiv.org/abs/1602.00904) | 10 | 14 | 4 (6.66, 8.57, 10, 12Hz) | 20-30 | 3s | 128Hz | 1 | 144M | ? |
+| [Nakanishi2015](https://neurotechx.github.io/moabb/generated/moabb.datasets.Nakanishi2015.html) | [GH](https://github.com/mnakanishi/12JFPM_SSVEP/raw/master/data/) | [PLoS](https://doi.org/10.1371/journal.pone.0140703) | 9 | 8 | 12 (9.25, 9.75, 10.25, ..., 14.75Hz) | 15 | 4.15s | 256Hz | 1 | 132M | ? |
+| [SSVEPExo](https://neurotechx.github.io/moabb/generated/moabb.datasets.SSVEPExo.html) | [zenodo](https://zenodo.org/record/2392979/files/) | [Neurocomputing](https://doi.org/10.1016/j.neucom.2016.01.007) | 12 | 8 | 4 (13, 17, 21Hz, rest) | 16 | 2s | 256Hz | 1 | 83M | ? |
+| [Wang2016](https://neurotechx.github.io/moabb/generated/moabb.datasets.Wang2016.html) | [ftp](ftp://sccn.ucsd.edu/pub/ssvep_benchmark_dataset/) | [TNSRE](https://doi.org/10.1109/tnsre.2016.2627556) | 32 | 62 | 40 (8, 8.2, ..., 15.8Hz) | 6 | 5s | 250Hz | 1 | 6.8G | ? |
 
-| Name | Link | Paper | #Subj | #Chan | #Trials / class | Trials length | Sampling rate | #Sessions | Size | License | Remarks |
-|-|-|-|-|-|-|-|-|-|-|-|-|
-| [Lee2019_SSVEP](https://neurotechx.github.io/moabb/generated/moabb.datasets.Lee2019_SSVEP.html) | [?](https://zenodo.org/record/806023/files/) | [?](https://hal.archives-ouvertes.fr/hal-00641412) | 24 | 16 | 3200 NT / 640 T | 1s | 512Hz | 1 | 7.2G | ? |
 
 # Datasets to include
 
