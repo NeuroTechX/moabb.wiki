@@ -4,6 +4,9 @@ To cite MOABB, you could use the following paper:
 # Papers using MOABB
 To explore academic works that cite/use MOABB you can check out the Connected Papers [Link](https://www.connectedpapers.com/main/dab6a458a6ba999607c08679464b6a930ff283b9/MOABB-Trustworthy-algorithm-benchmarking-for-BCIs/graph)
 
+## 2022
+* Zoumpourlis, G., & Patras, I. (2022). Motor Imagery Decoding Using Ensemble Curriculum Learning and Collaborative Training. arXiv preprint [arXiv:2211.11460](https://arxiv.org/abs/2211.11460).
+
 ## 2021
 * Matthijs Pals, Rafael J. Pérez Belizón, Nicolas Berberich, Stefan K. Ehrlich, John Nassour & Gordon Cheng. ["Demonstrating the Viability of Mapping Deep Learning Based EEG Decoders to Spiking Networks on Low-powered Neuromorphic Chips"](https://ieeexplore.ieee.org/abstract/document/9629621), IEEE Engineering in Medicine & Biology Society (EMBC). [DOI](https://doi.org/10.1109/EMBC46164.2021.9629621)
 
