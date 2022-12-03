@@ -5,6 +5,7 @@ To cite MOABB, you could use the following paper:
 To explore academic works that cite/use MOABB you can check out the Connected Papers [Link](https://www.connectedpapers.com/main/dab6a458a6ba999607c08679464b6a930ff283b9/MOABB-Trustworthy-algorithm-benchmarking-for-BCIs/graph)
 
 ## 2022
+* P. Guetschel, T. Papadopoulo, M. Tangermann. Embedding neurophysiological signals. Proc. of the IEEE MetroXRAINE conference, Oct 2022, Roma, Italy. [HAL](https://hal.inria.fr/hal-03878615)
 * Zoumpourlis, G., & Patras, I. (2022). Motor Imagery Decoding Using Ensemble Curriculum Learning and Collaborative Training. arXiv preprint [arXiv:2211.11460](https://arxiv.org/abs/2211.11460).
 
 ## 2021
