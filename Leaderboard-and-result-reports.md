@@ -17,6 +17,6 @@ Data filtered between 7-35 Hz. Epoch length are dataset-dependent and use maximu
 
 ## All classes of dataset
 
-| Dataset | Pipeline | Evaluation type | Average score across subjects | Sessions above chance level |
-|-|-|-|-|-|
+| Dataset | Pipeline | Evaluation type | #Classes | Average score across subjects | Sessions above chance level |
+|-|-|-|-|-|-|
 
