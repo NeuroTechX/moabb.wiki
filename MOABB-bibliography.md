@@ -5,6 +5,8 @@ To cite MOABB, you could use the following paper:
 To explore academic works that cite/use MOABB you can check out the Connected Papers [Link](https://www.connectedpapers.com/main/dab6a458a6ba999607c08679464b6a930ff283b9/MOABB-Trustworthy-algorithm-benchmarking-for-BCIs/graph)
 
 ## 2022
+* D. Kostas-Heliokinde (2022) On the difficulty of training deep neural networks with raw encephalography data. [PhD](https://tspace.library.utoronto.ca/bitstream/1807/125310/1/Kostas_Demetres_202211_PhD_thesis.pdf)
+* X. Chen, X. Teng, H. Chen, Y. Pan, P. Geyer. (2022) Toward reliable signals decoding for electroencephalogram: A benchmark study to EEGNeX. [arXiv](https://arxiv.org/abs/2207.12369)
 * P. Guetschel, T. Papadopoulo, M. Tangermann. Embedding neurophysiological signals. Proc. of the IEEE MetroXRAINE conference, Oct 2022, Roma, Italy. [HAL](https://hal.inria.fr/hal-03878615)
 * Zoumpourlis, G., & Patras, I. (2022). Motor Imagery Decoding Using Ensemble Curriculum Learning and Collaborative Training. arXiv preprint [arXiv:2211.11460](https://arxiv.org/abs/2211.11460).
 
