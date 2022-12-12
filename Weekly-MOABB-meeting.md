@@ -1,3 +1,31 @@
+# 2022
+- Monday 12 December 2022:
+  1. New papers in BCI and using MOABB in the [wiki section](https://github.com/NeuroTechX/moabb/wiki/MOABB-bibliography)
+  2. GridSearchCV: Discussion on how to tune models if 2 sessions are available. Existing behavior: GridSearch on one session and use it to predict data from the same session. Proposition: as all dataset is available, GridSearch on all session to find best parameters, then train using those parameters on one session and test it on data from the same session (WithinSession) or other session (CrossSession). Making model selection on whole data, then training on subset of the data is quite similar to leaking information. This goes towards a more offline version of MOABB, where efforts could made to bridge the gap with online BCI evaluation.
+
+- Monday 5 December 2022
+  1. Chance level evaluation
+  2. Reporting results in [wiki](https://github.com/NeuroTechX/moabb/wiki/Leaderboard-and-result-reports)
+
+- Monday 28 November 2022
+  1. Igor Cararra: Pseudo Online Evaluation
+
+- Monday 21 November 2022
+  1. Link with braindecode
+
+- Monday 14 November 2022
+  1. Bruno Aristimunha Pinto: Deep learning and braindecode
+
+- Monday 7 November 2022
+- Monday 31 October 2022
+- Monday 24 October 2022
+- Monday 17 October 2022
+- Monday 10 October 2022
+- Monday 3 October 2022
+
+
+# 2021
+
 - Wednesday 2nd June
   1. Open discussion:
      - Use a data sanity check, see [#184](https://github.com/NeuroTechX/moabb/issues/184). Jan already generated all the plot for P300 datasets, but it is too large (150 MB). Right now, it is a Python script that load the data through MOABB and generates the plots. To share those plot files, we could use another Github repo or a Figshare/Zenodo repo. We could upload the butterfly plots, the joint map and the min-max distribution. It is also possible to extract and share the information about all datasets in a CSV file.
