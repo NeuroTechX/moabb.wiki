@@ -5,6 +5,7 @@ To cite MOABB, you could use the following paper:
 To explore academic works that cite/use MOABB you can check out the Connected Papers [Link](https://www.connectedpapers.com/main/dab6a458a6ba999607c08679464b6a930ff283b9/MOABB-Trustworthy-algorithm-benchmarking-for-BCIs/graph)
 
 ## 2022
+* Wilson, D., Gemein, L. A. W., Schirrmeister, R. T., & Ball, T. (2022). Deep Riemannian Networks for EEG Decoding. [arXiv preprint](https://arxiv.org/abs/2212.10426).
 * Demir, A., Khalil, I., & Kiziltan, B. (2022). EEG-NeXt: A Modernized ConvNet for The Classification of Cognitive Activity from EEG. [arXiv](https://arxiv.org/pdf/2212.04951.pdf)
 * D. Kostas-Heliokinde (2022) On the difficulty of training deep neural networks with raw encephalography data. [PhD](https://tspace.library.utoronto.ca/bitstream/1807/125310/1/Kostas_Demetres_202211_PhD_thesis.pdf)
 * X. Chen, X. Teng, H. Chen, Y. Pan, P. Geyer. (2022) Toward reliable signals decoding for electroencephalogram: A benchmark study to EEGNeX. [arXiv](https://arxiv.org/abs/2207.12369)
