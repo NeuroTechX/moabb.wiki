@@ -16,6 +16,47 @@ Data filtered between 7-35 Hz. Epoch length are dataset-dependent and use maximu
 |           |               | Log Variance SVM | 0.854676 | |
 |           |               |Tangent Space SVM | 0.938613 | |
 |           |               |     CSP + optSVM | 0.928818 | |
+| 001-2014  | WithinSession |                       CSP + LDA |  0.823360 | |
+|           |               |                             MDM |  0.816943 | |
+|           |               |                       CSP + SVM |  0.828946 | |
+|           |               |                Log Variance LDA |  0.779562 | |
+|           |               |                Tangent Space LR |  0.874123 | |
+|           |               |                Log Variance SVM |  0.711478 | |
+|           |               |               Tangent Space SVM |  0.864214 | |
+|           |               |                    CSP + optSVM |  0.820544 | |
+| 004-2014  | WithinSession |                       CSP + LDA |  0.800957 | |
+|           |               |                             MDM |  0.776555 | |
+|           |               |                       CSP + SVM |  0.796910 | |
+|           |               |                Log Variance LDA |  0.785073 | |
+|           |               |                Tangent Space LR |  0.800938 | |
+|           |               |                Log Variance SVM |  0.779423 | |
+|           |               |               Tangent Space SVM |  0.798726 | |
+|           |               |                    CSP + optSVM |  0.791219 | |
+| Cho2017   | WithinSession |                       CSP + LDA |  0.711742 | |
+|           |               |                             MDM |  0.635015 | |
+|           |               |                       CSP + SVM |  0.712101 | |
+|           |               |                Log Variance LDA |  0.645397 | |
+|           |               |                Tangent Space LR |  0.745154 | |
+|           |               |                Log Variance SVM |  0.661121 | |
+|           |               |               Tangent Space SVM |  0.743365 | |
+|           |               |                    CSP + optSVM |  0.706311 | |
+| Physionet Motor Imagery | WithinSession |         CSP + LDA |  0.657480 | |
+|                         |               |               MDM |  0.547599 | |
+|                         |               |         CSP + SVM |  0.651111 | |
+|                         |               |  Log Variance LDA |  0.619386 | |
+|                         |               |  Tangent Space LR |  0.672834 | |
+|                         |               |  Log Variance SVM |  0.624919 | |
+|                         |               | Tangent Space SVM |  0.694299 | |
+|                         |               |      CSP + optSVM |  0.648555 | |
+| Weibo 2014              | WithinSession |         CSP + LDA |  0.807191 | |
+|                         |               |               MDM |  0.588015 | |
+|                         |               |         CSP + SVM |  0.801518 | |
+|                         |               |  Log Variance LDA |  0.741323 | |
+|                         |               |  Tangent Space LR |  0.836191 | |
+|                         |               |  Log Variance SVM |  0.728597 | |
+|                         |               | Tangent Space SVM |  0.837777 | |
+|                         |               |      CSP + optSVM |  0.798406 | |
+
 
 
 ## Right hand/feet classes
