@@ -56,8 +56,30 @@ Data filtered between 7-35 Hz. Epoch length are dataset-dependent and use maximu
 |                         |               |  Log Variance SVM |  0.728597 | |
 |                         |               | Tangent Space SVM |  0.837777 | |
 |                         |               |      CSP + optSVM |  0.798406 | |
-
-
+| Lee2019_MI              | WithinSession |         CSP + LDA |  0.768815 | |
+|                         |               |               MDM |  0.702296 | |
+|                         |               |         CSP + SVM |  0.769074 | |
+|                         |               |  Log Variance LDA |  0.662278 | |
+|                         |               |  Tangent Space LR |  0.830926 | |
+|                         |               |  Log Variance SVM |  0.740407 | |
+|                         |               | Tangent Space SVM |  0.841815 | |
+|                         |               |      CSP + optSVM |  0.765315 | |
+| Grosse-Wentrup 2009     | WithinSession |         CSP + LDA |  0.764378 | |
+|                         |               |               MDM |  0.642911 | |
+|                         |               |         CSP + SVM |  0.771578 | |
+|                         |               |  Log Variance LDA |  0.787111 | |
+|                         |               |  Tangent Space LR |  0.876000 | |
+|                         |               |  Log Variance SVM |  0.809867 | |
+|                         |               | Tangent Space SVM |  0.884600 | |
+|                         |               |      CSP + optSVM |  0.775644 | |
+| Shin2017A               | WithinSession |         CSP + LDA |  0.722989 | |
+|                         |               |               MDM |  0.629885 | |
+|                         |               |         CSP + SVM |  0.713218 | |
+|                         |               |  Log Variance LDA |  0.617816 | |
+|                         |               |  Tangent Space LR |  0.693103 | |
+|                         |               |  Log Variance SVM |  0.615517 | |
+|                         |               | Tangent Space SVM |  0.721839 | |
+|                         |               |      CSP + optSVM |  0.729310 | |
 
 ## Right hand/feet classes
 
