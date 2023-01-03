@@ -1,3 +1,9 @@
+# 2023
+- Monday 2 January 2023:
+  1. Discussed running benchmark on colab
+  2. Discussed and merged the benchmark function PR
+  3. Discussed PR #302 - Return raw with get_data
+
 # 2022
 - Monday 12 December 2022:
   1. New papers in BCI and using MOABB in the [wiki section](https://github.com/NeuroTechX/moabb/wiki/MOABB-bibliography)
