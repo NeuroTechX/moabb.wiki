@@ -80,6 +80,15 @@ Data filtered between 7-35 Hz. Epoch length are dataset-dependent and use maximu
 |                         |               |  Log Variance SVM |  0.615517 | |
 |                         |               | Tangent Space SVM |  0.721839 | |
 |                         |               |      CSP + optSVM |  0.729310 | |
+| Schirrmeister2017       | WithinSession |         CSP + LDA |  0.772348 | |
+|                         |               |               MDM |  0.615261 | |
+|                         |               |         CSP + SVM |  0.771553 | |
+|                         |               |  Log Variance LDA |  0.784386 | |
+|                         |               |  Tangent Space LR |  0.872200 | |
+|                         |               |  Log Variance SVM |  0.787537 | |
+|                         |               | Tangent Space SVM |  0.876428 | |
+|                         |               |      CSP + optSVM |  0.769153 | |
+
 
 ## Right hand/feet classes
 
