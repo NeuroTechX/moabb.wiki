@@ -121,5 +121,37 @@ TODO:
 |                         |               |       AM + optSVM |  0.742366 | 3 | |
 |                         |               |  **`Tangent Space LR`** |  **`0.848793`** | 3 | |
 |                         |               |      CSP + optSVM |  0.818829 | 3 | |
+|                  001-2014 | WithinSession | DLCSPauto + shLDA |  0.663070 | 4 | |
+|                           |               |         CSP + LDA |  0.659941 | 4 | |
+|                           |               |       TS + optSVM |  0.714290 | 4 | |
+|                           |               |               MDM |  0.616008 | 4 | |
+|                           |               |         CSP + SVM |  0.667110 | 4 | |
+|                           |               |       AM + optSVM |  0.565252 | 4 | |
+|                           |               |  **`Tangent Space LR`** |  **`0.719735`** | 4 | |
+|                           |               |      CSP + optSVM |  0.660210 | 4 | |
+|   Physionet Motor Imagery | WithinSession | DLCSPauto + shLDA |  0.468488 | 4 | |
+|                           |               |         CSP + LDA |  0.477343 | 4 | |
+|                           |               |       TS + optSVM |  0.557987 | 4 | |
+|                           |               |               MDM |  0.429645 | 4 | |
+|                           |               |         CSP + SVM |  0.471500 | 4 | |
+|                           |               |       AM + optSVM |  0.458511 | 4 | |
+|                           |               |  **`Tangent Space LR`** |  **`0.585544`** | 4 | |
+|                           |               |      CSP + optSVM |  0.479305 | 4 | |
+| Schirrmeister2017         | WithinSession | DLCSPauto + shLDA |  0.728150 | 4 | |
+|                           |               |         CSP + LDA |  0.729715 | 4 | |
+|                           |               |       TS + optSVM |  0.841548 | 4 | |
+|                           |               |               MDM |  0.520315 | 4 | |
+|                           |               |         CSP + SVM |  0.733400 | 4 | |
+|                           |               |       AM + optSVM |  0.726038 | 4 | |
+|                           |               |  **`Tangent Space LR`** |  **`0.845914`** | 4 | |
+|                           |               |      CSP + optSVM |  0.733464 | 4 | |
+|                Zhou 2016  | WithinSession | DLCSPauto + shLDA |  0.820614 | 4 | |
+|                           |               |         CSP + LDA |  0.829631 | 4 | |
+|                           |               |       TS + optSVM |  0.834106 | 4 | |
+|                           |               |               MDM |  0.760476 | 4 | |
+|                           |               |         CSP + SVM |  0.831694 | 4 | |
+|                           |               |       AM + optSVM |  0.742366 | 4 | |
+|                           |               |  **`Tangent Space LR`** |  **`0.848793`** | 4 | |
+|                           |               |      CSP + optSVM |  0.818829 | 4 | |
 
 
