@@ -17,11 +17,11 @@ TODO:
 |           |               |                             MDM |  0.816943 | L |
 |           |               |                       CSP + SVM |  0.828946 | L |
 |           |               |                Log Variance LDA |  0.779562 | L |
-|           |               |                Tangent Space LR |  0.874123 | L |
+|           |               |                **`Tangent Space LR`** |  **`0.874123`** | L |
 |           |               |                Log Variance SVM |  0.711478 | L |
 |           |               |               Tangent Space SVM |  0.864214 | L |
 |           |               |                    CSP + optSVM |  0.820544 | L |
-| 004-2014  | WithinSession |                       CSP + LDA |  0.800957 | L |
+| 004-2014  | WithinSession |                       **`CSP + LDA`** |  **`0.800957`** | L |
 |           |               |                             MDM |  0.776555 | L |
 |           |               |                       CSP + SVM |  0.796910 | L |
 |           |               |                Log Variance LDA |  0.785073 | L |
@@ -33,7 +33,7 @@ TODO:
 |           |               |                             MDM |  0.635015 | |
 |           |               |                       CSP + SVM |  0.712101 | |
 |           |               |                Log Variance LDA |  0.645397 | |
-|           |               |                Tangent Space LR |  0.745154 | |
+|           |               |                **`Tangent Space LR`** |  **`0.745154`** | |
 |           |               |                Log Variance SVM |  0.661121 | |
 |           |               |               Tangent Space SVM |  0.743365 | |
 |           |               |                    CSP + optSVM |  0.706311 | |
@@ -43,7 +43,7 @@ TODO:
 |                         |               |  Log Variance LDA |  0.787111 | |
 |                         |               |  Tangent Space LR |  0.876000 | |
 |                         |               |  Log Variance SVM |  0.809867 | |
-|                         |               | Tangent Space SVM |  0.884600 | |
+|                         |               | **`Tangent Space SVM`** |  **`0.884600`** | |
 |                         |               |      CSP + optSVM |  0.775644 | |
 | Lee2019_MI              | WithinSession |         CSP + LDA |  0.768815 | |
 |                         |               |               MDM |  0.702296 | |
@@ -51,7 +51,7 @@ TODO:
 |                         |               |  Log Variance LDA |  0.662278 | |
 |                         |               |  Tangent Space LR |  0.830926 | |
 |                         |               |  Log Variance SVM |  0.740407 | |
-|                         |               | Tangent Space SVM |  0.841815 | |
+|                         |               | **`Tangent Space SVM`** |  **`0.841815`** | |
 |                         |               |      CSP + optSVM |  0.765315 | |
 | Physionet Motor Imagery | WithinSession |         CSP + LDA |  0.657480 | |
 |                         |               |               MDM |  0.547599 | |
@@ -59,7 +59,7 @@ TODO:
 |                         |               |  Log Variance LDA |  0.619386 | |
 |                         |               |  Tangent Space LR |  0.672834 | |
 |                         |               |  Log Variance SVM |  0.624919 | |
-|                         |               | Tangent Space SVM |  0.694299 | |
+|                         |               | **`Tangent Space SVM`** |  **`0.694299`** | |
 |                         |               |      CSP + optSVM |  0.648555 | |
 | Schirrmeister2017       | WithinSession |         CSP + LDA |  0.772348 | |
 |                         |               |               MDM |  0.615261 | |
@@ -67,7 +67,7 @@ TODO:
 |                         |               |  Log Variance LDA |  0.784386 | |
 |                         |               |  Tangent Space LR |  0.872200 | |
 |                         |               |  Log Variance SVM |  0.787537 | |
-|                         |               | Tangent Space SVM |  0.876428 | |
+|                         |               | **`Tangent Space SVM`** |  **`0.876428`** | |
 |                         |               |      CSP + optSVM |  0.769153 | |
 | Shin2017A               | WithinSession |         CSP + LDA |  0.722989 | |
 |                         |               |               MDM |  0.629885 | |
@@ -76,20 +76,20 @@ TODO:
 |                         |               |  Tangent Space LR |  0.693103 | |
 |                         |               |  Log Variance SVM |  0.615517 | |
 |                         |               | Tangent Space SVM |  0.721839 | |
-|                         |               |      CSP + optSVM |  0.729310 | |
+|                         |               |      **`CSP + optSVM`** |  **`0.729310`** | |
 | Weibo 2014              | WithinSession |         CSP + LDA |  0.807191 | |
 |                         |               |               MDM |  0.588015 | |
 |                         |               |         CSP + SVM |  0.801518 | |
 |                         |               |  Log Variance LDA |  0.741323 | |
 |                         |               |  Tangent Space LR |  0.836191 | |
 |                         |               |  Log Variance SVM |  0.728597 | |
-|                         |               | Tangent Space SVM |  0.837777 | |
+|                         |               | **`Tangent Space SVM`** |  **`0.837777`** | |
 |                         |               |      CSP + optSVM |  0.798406 | |
 | Zhou 2016 | WithinSession |        CSP + LDA | 0.931489 | |
 |           |               |              MDM | 0.907018 | |
 |           |               |        CSP + SVM | 0.932315 | |
 |           |               | Log Variance LDA | 0.883861 | |
-|           |               | Tangent Space LR | 0.941601 | |
+|           |               | **`Tangent Space LR`** | **`0.941601`** | |
 |           |               | Log Variance SVM | 0.854676 | |
 |           |               |Tangent Space SVM | 0.938613 | |
 |           |               |     CSP + optSVM | 0.928818 | |
@@ -111,7 +111,7 @@ TODO:
 |                         |               |               MDM |  0.606250 | 3 | |
 |                         |               |         CSP + SVM |  0.622917 | 3 | |
 |                         |               |       AM + optSVM |  0.497917 | 3 | |
-|                         |               |  Tangent Space LR |  0.691667 | 3 | |
+|                         |               |  **`Tangent Space LR`** |  **`0.691667`** | 3 | |
 |                         |               |      CSP + optSVM |  0.622917 | 3 | |
 | Zhou 2016               | WithinSession | DLCSPauto + shLDA |  0.820614 | 3 | |
 |                         |               |         CSP + LDA |  0.829631 | 3 | |
@@ -119,7 +119,7 @@ TODO:
 |                         |               |               MDM |  0.760476 | 3 | |
 |                         |               |         CSP + SVM |  0.831694 | 3 | |
 |                         |               |       AM + optSVM |  0.742366 | 3 | |
-|                         |               |  Tangent Space LR |  0.848793 | 3 | |
+|                         |               |  **`Tangent Space LR`** |  **`0.848793`** | 3 | |
 |                         |               |      CSP + optSVM |  0.818829 | 3 | |
 
 
