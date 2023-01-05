@@ -103,6 +103,23 @@ TODO:
 
 ## All classes of dataset
 
-| Dataset | Pipeline | Evaluation type | #Classes | Average score across subjects | Sessions above chance level |
+| Dataset | Pipeline | Evaluation type | Avg score | #Classes | Confirmed |
 |-|-|-|-|-|-|
+| Alexandre Motor Imagery | WithinSession | DLCSPauto + shLDA |  0.606250 | 3 | |
+|                         |               |         CSP + LDA |  0.610417 | 3 | |
+|                         |               |       TS + optSVM |  0.675000 | 3 | |
+|                         |               |               MDM |  0.606250 | 3 | |
+|                         |               |         CSP + SVM |  0.622917 | 3 | |
+|                         |               |       AM + optSVM |  0.497917 | 3 | |
+|                         |               |  Tangent Space LR |  0.691667 | 3 | |
+|                         |               |      CSP + optSVM |  0.622917 | 3 | |
+| Zhou 2016               | WithinSession | DLCSPauto + shLDA |  0.820614 | 3 | |
+|                         |               |         CSP + LDA |  0.829631 | 3 | |
+|                         |               |       TS + optSVM |  0.834106 | 3 | |
+|                         |               |               MDM |  0.760476 | 3 | |
+|                         |               |         CSP + SVM |  0.831694 | 3 | |
+|                         |               |       AM + optSVM |  0.742366 | 3 | |
+|                         |               |  Tangent Space LR |  0.848793 | 3 | |
+|                         |               |      CSP + optSVM |  0.818829 | 3 | |
+
 
