@@ -15,6 +15,8 @@ To explore academic works that cite/use MOABB you can check out the Connected Pa
 * Barthélemy, Q., Chevallier, S., Bertrand-Lalo, R., & Clisson, P. (2022). End-to-end P300 BCI using Bayesian accumulation of Riemannian probabilities. [Brain Computer Interface journal](https://arxiv.org/pdf/2203.07807.pdf)
 * Couvy-Duchesne, B., Bottani, S., Camenen, E., Fang, F., Fikere, M., Gonzalez-Astudillo, J., ... & Wright, M. (2022). Main existing datasets for open data research on humans. [HAL](https://hal.science/hal-03666558/)
 * P. Guetschel, T. Papadopoulo, M. Tangermann. Embedding neurophysiological signals. Proc. of the IEEE MetroXRAINE conference, Oct 2022, Roma, Italy. [HAL](https://hal.inria.fr/hal-03878615)
+* J. Gonzalez-Astudillo. Development of Network Features for Brain-Computer Interfaces. [PhD](https://hal.inria.fr/tel-03913622v1)
+
 * Zoumpourlis, G., & Patras, I. (2022). Motor Imagery Decoding Using Ensemble Curriculum Learning and Collaborative Training. arXiv preprint [arXiv:2211.11460](https://arxiv.org/abs/2211.11460).
 
 ## 2021
