@@ -12,6 +12,8 @@ To explore academic works that cite/use MOABB you can check out the Connected Pa
 * Demir, A., Khalil, I., & Kiziltan, B. (2022). EEG-NeXt: A Modernized ConvNet for The Classification of Cognitive Activity from EEG. [arXiv](https://arxiv.org/pdf/2212.04951.pdf)
 * D. Kostas-Heliokinde (2022) On the difficulty of training deep neural networks with raw encephalography data. [PhD](https://tspace.library.utoronto.ca/bitstream/1807/125310/1/Kostas_Demetres_202211_PhD_thesis.pdf)
 * X. Chen, X. Teng, H. Chen, Y. Pan, P. Geyer. (2022) Toward reliable signals decoding for electroencephalogram: A benchmark study to EEGNeX. [arXiv](https://arxiv.org/abs/2207.12369)
+* Barthélemy, Q., Chevallier, S., Bertrand-Lalo, R., & Clisson, P. (2022). End-to-end P300 BCI using Bayesian accumulation of Riemannian probabilities. [Brain Computer Interface journal](https://arxiv.org/pdf/2203.07807.pdf)
+* Couvy-Duchesne, B., Bottani, S., Camenen, E., Fang, F., Fikere, M., Gonzalez-Astudillo, J., ... & Wright, M. (2022). Main existing datasets for open data research on humans. [HAL](https://hal.science/hal-03666558/)
 * P. Guetschel, T. Papadopoulo, M. Tangermann. Embedding neurophysiological signals. Proc. of the IEEE MetroXRAINE conference, Oct 2022, Roma, Italy. [HAL](https://hal.inria.fr/hal-03878615)
 * Zoumpourlis, G., & Patras, I. (2022). Motor Imagery Decoding Using Ensemble Curriculum Learning and Collaborative Training. arXiv preprint [arXiv:2211.11460](https://arxiv.org/abs/2211.11460).
 
