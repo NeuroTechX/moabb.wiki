@@ -77,22 +77,22 @@ TODO:
 |                         |               |  Log Variance SVM |  0.615517 | |
 |                         |               | Tangent Space SVM |  0.721839 | |
 |                         |               |      **`CSP + optSVM`** |  **`0.729310`** | |
-| Weibo 2014              | WithinSession |         CSP + LDA |  0.807191 | |
-|                         |               |               MDM |  0.588015 | |
-|                         |               |         CSP + SVM |  0.801518 | |
-|                         |               |  Log Variance LDA |  0.741323 | |
-|                         |               |  Tangent Space LR |  0.836191 | |
-|                         |               |  Log Variance SVM |  0.728597 | |
-|                         |               | **`Tangent Space SVM`** |  **`0.837777`** | |
-|                         |               |      CSP + optSVM |  0.798406 | |
-| Zhou 2016 | WithinSession |        CSP + LDA | 0.931489 | |
-|           |               |              MDM | 0.907018 | |
-|           |               |        CSP + SVM | 0.932315 | |
-|           |               | Log Variance LDA | 0.883861 | |
-|           |               | **`Tangent Space LR`** | **`0.941601`** | |
-|           |               | Log Variance SVM | 0.854676 | |
-|           |               |Tangent Space SVM | 0.938613 | |
-|           |               |     CSP + optSVM | 0.928818 | |
+| Weibo 2014              | WithinSession |         CSP + LDA |  0.807191 | L |
+|                         |               |               MDM |  0.588015 | L |
+|                         |               |         CSP + SVM |  0.801518 | L |
+|                         |               |  Log Variance LDA |  0.741323 | L |
+|                         |               |  Tangent Space LR |  0.836191 | L |
+|                         |               |  Log Variance SVM |  0.728597 | L |
+|                         |               | **`Tangent Space SVM`** |  **`0.837777`** | L |
+|                         |               |      CSP + optSVM |  0.798406 | L |
+| Zhou 2016 | WithinSession |        CSP + LDA | 0.931489 | L |
+|           |               |              MDM | 0.907018 | L |
+|           |               |        CSP + SVM | 0.932315 | L |
+|           |               | Log Variance LDA | 0.883861 | L |
+|           |               | **`Tangent Space LR`** | **`0.941601`** | L |
+|           |               | Log Variance SVM | 0.854676 | L |
+|           |               |Tangent Space SVM | 0.938613 | L |
+|           |               |     CSP + optSVM | 0.928818 | L |
 
 
 ## Right hand/feet classes
