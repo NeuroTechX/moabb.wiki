@@ -6,6 +6,7 @@ To explore academic works that cite/use MOABB you can check out the Connected Pa
 
 ## 2022
 * Bleuzé, A., Mattout, J., & Congedo, M. (2022). Tangent space alignment: Transfer learning for Brain-Computer Interface. [Frontiers in Human Neuroscience](https://hal.science/hal-03891948/).
+* Kobler, R. J., Hirayama, J. I., Zhao, Q., & Kawanabe, M. (2022). SPD domain-specific batch normalization to crack interpretable unsupervised domain adaptation in EEG. [NeurIPS](https://arxiv.org/pdf/2206.01323.pdf)
 * Fang, Y., Yap, P. T., Lin, W., Zhu, H., & Liu, M. (2022). Source-Free Unsupervised Domain Adaptation: A Survey. [arXiv preprint](https://arxiv.org/abs/2301.00265). 
 * Wilson, D., Gemein, L. A. W., Schirrmeister, R. T., & Ball, T. (2022). Deep Riemannian Networks for EEG Decoding. [arXiv preprint](https://arxiv.org/abs/2212.10426).
 * Demir, A., Khalil, I., & Kiziltan, B. (2022). EEG-NeXt: A Modernized ConvNet for The Classification of Cognitive Activity from EEG. [arXiv](https://arxiv.org/pdf/2212.04951.pdf)
