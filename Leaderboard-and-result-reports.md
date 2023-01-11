@@ -153,5 +153,19 @@ TODO:
 |                           |               |       AM + optSVM |  0.742366 | 4 | |
 |                           |               |  **`Tangent Space LR`** |  **`0.848793`** | 4 | |
 |                           |               |      CSP + optSVM |  0.818829 | 4 | |
-
-
+|                  004-2015 | WithinSession | DLCSPauto + shLDA |  0.270952 | 5 | |
+|                           |               |         CSP + LDA |  0.270754 | 5 | |
+|                           |               |       TS + optSVM |  0.450595 | 5 | |
+|                           |               |               MDM |  0.241905 | 5 | |
+|                           |               |         CSP + SVM |  0.268373 | 5 | |
+|                           |               |       AM + optSVM |  0.340794 | 5 | |
+|                           |               |  Tangent Space LR |  0.448056 | 5 | |
+|                           |               |      CSP + optSVM |  0.267540 | 5 | |
+| Physionet Motor Imagery   | WithinSession | DLCSPauto + shLDA |  0.468488 | 5 | |
+|                           |               |         CSP + LDA |  0.477343 | 5 | |
+|                           |               |       TS + optSVM |  0.557987 | 5 | |
+|                           |               |               MDM |  0.429645 | 5 | |
+|                           |               |         CSP + SVM |  0.471500 | 5 | |
+|                           |               |       AM + optSVM |  0.458511 | 5 | |
+|                           |               |  Tangent Space LR |  0.585544 | 5 | |
+|                           |               |      CSP + optSVM |  0.479305 | 5 | |
