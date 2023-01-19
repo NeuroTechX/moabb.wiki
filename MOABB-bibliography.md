@@ -4,6 +4,9 @@ To cite MOABB, you could use the following paper:
 # Papers using MOABB
 To explore academic works that cite/use MOABB you can check out the Connected Papers [Link](https://www.connectedpapers.com/main/dab6a458a6ba999607c08679464b6a930ff283b9/MOABB-Trustworthy-algorithm-benchmarking-for-BCIs/graph)
 
+## 2023
+* E. Fallenius, L. Karlsson, (2023). Tensor Decompositions of EEG Signals for Transfer Learning Applications, [Tech Report](https://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=9098871&fileOId=9098881)
+
 ## 2022
 * Bleuzé, A., Mattout, J., & Congedo, M. (2022). Tangent space alignment: Transfer learning for Brain-Computer Interface. [Frontiers in Human Neuroscience](https://hal.science/hal-03891948/).
 * Kobler, R. J., Hirayama, J. I., Zhao, Q., & Kawanabe, M. (2022). SPD domain-specific batch normalization to crack interpretable unsupervised domain adaptation in EEG. [NeurIPS](https://arxiv.org/pdf/2206.01323.pdf)
