@@ -14,6 +14,8 @@ To explore academic works that cite/use MOABB you can check out the Connected Pa
 * Fang, Y., Yap, P. T., Lin, W., Zhu, H., & Liu, M. (2022). Source-Free Unsupervised Domain Adaptation: A Survey. [arXiv preprint](https://arxiv.org/abs/2301.00265). 
 * Wilson, D., Gemein, L. A. W., Schirrmeister, R. T., & Ball, T. (2022). Deep Riemannian Networks for EEG Decoding. [arXiv preprint](https://arxiv.org/abs/2212.10426).
 * Demir, A., Khalil, I., & Kiziltan, B. (2022). EEG-NeXt: A Modernized ConvNet for The Classification of Cognitive Activity from EEG. [arXiv](https://arxiv.org/pdf/2212.04951.pdf)
+* Chevallier, S., Corsi, M. C., Yger, F., & Fallani, F. D. V. (2022). Riemannian geometry for combining functional connectivity metrics and covariance in BCI. [Software Impacts](https://hal.science/hal-03772666), 12, 100254.
+* Corsi, M. C., Chevallier, S., Fallani, F. D. V., & Yger, F. (2022). Functional connectivity ensemble method to enhance BCI performance (FUCONE). [IEEE Transactions on Biomedical Engineering](https://hal.inria.fr/hal-03594331).
 * D. Kostas-Heliokinde (2022) On the difficulty of training deep neural networks with raw encephalography data. [PhD](https://tspace.library.utoronto.ca/bitstream/1807/125310/1/Kostas_Demetres_202211_PhD_thesis.pdf)
 * X. Chen, X. Teng, H. Chen, Y. Pan, P. Geyer. (2022) Toward reliable signals decoding for electroencephalogram: A benchmark study to EEGNeX. [arXiv](https://arxiv.org/abs/2207.12369)
 * Barthélemy, Q., Chevallier, S., Bertrand-Lalo, R., & Clisson, P. (2022). End-to-end P300 BCI using Bayesian accumulation of Riemannian probabilities. [Brain Computer Interface journal](https://arxiv.org/pdf/2203.07807.pdf)
