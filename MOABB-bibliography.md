@@ -6,6 +6,7 @@ To explore academic works that cite/use MOABB you can check out the Connected Pa
 
 ## 2023
 * E. Fallenius, L. Karlsson, (2023). Tensor Decompositions of EEG Signals for Transfer Learning Applications, [Tech Report](https://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=9098871&fileOId=9098881)
+* Hu, H., Yue, K., Guo, M., Lu, K., & Liu, Y. (2023). Subject Separation Network for Reducing Calibration Time of MI-Based BCI. [Brain Sciences](https://www.mdpi.com/2076-3425/13/2/221/pdf), 13(2), 221.
 
 ## 2022
 * Bleuzé, A., Mattout, J., & Congedo, M. (2022). Tangent space alignment: Transfer learning for Brain-Computer Interface. [Frontiers in Human Neuroscience](https://hal.science/hal-03891948/).
