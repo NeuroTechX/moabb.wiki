@@ -5,6 +5,7 @@ To cite MOABB, you could use the following paper:
 To explore academic works that cite/use MOABB you can check out the Connected Papers [Link](https://www.connectedpapers.com/main/dab6a458a6ba999607c08679464b6a930ff283b9/MOABB-Trustworthy-algorithm-benchmarking-for-BCIs/graph)
 
 ## 2023
+* Xu, D., Tang, F., Li, Y., Zhang, Q., & Feng, X. (2023). An Analysis of Deep Learning Models in SSVEP-Based BCI: A Survey. Brain Sciences, 13(3), 483. [paper](https://www.mdpi.com/2076-3425/13/3/483)
 * Deny, P., & Choi, K. W. (2023) A Study on Graph Transformer-based Network for Brain-Computer Interface. [paper](https://journal-home.s3.ap-northeast-2.amazonaws.com/site/2023w/abs/0216-ZXZHY.pdf)
 * Carrara, I., & Papadopoulo, T. (2023). Classification of BCI-EEG based on augmented covariance matrix. [arXiv](https://arxiv.org/pdf/2302.04508.pdf).
 * Andreev, A., & Cattan, G. (2023). Quantum Support Vector Machine Applied to the Classication of EEG Signals with Riemanian Geometry (HAL)[https://hal.science/hal-03939121/document]
