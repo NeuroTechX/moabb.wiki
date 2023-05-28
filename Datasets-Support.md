@@ -66,6 +66,9 @@ For Ofner2017, classes are : "right_elbow_flexion", "right_elbow_extension", "ri
 
 To complete
 
+## Motor Imagery
+- https://openneuro.org/datasets/ds004362/versions/1.0.0
+
 ## SSVEP
 | Name of the Dataset | Description | Link to Dataset | Direct Download | Link to Paper | Type of Paradigm | Number of Subjects | Number of Electrodes | Size of the Dataset | License |
 |-|-|-|-|-|-|-|-|-|-| 
