@@ -5,6 +5,7 @@ To cite MOABB, you could use the following paper:
 To explore academic works that cite/use MOABB you can check out the Connected Papers [Link](https://www.connectedpapers.com/main/dab6a458a6ba999607c08679464b6a930ff283b9/MOABB-Trustworthy-algorithm-benchmarking-for-BCIs/graph)
 
 ## 2023
+* Dolzhikova, I., Abibullaev, B., & Zollanvari, A. (2023). A Jackknifed-inspired deep learning approach to subject-independent classification of EEG. [Pattern Recognition Letters](https://www.sciencedirect.com/science/article/pii/S0167865523002830).
 * Gwon, D., Won, K., Song, M., Nam, C. S., Jun, S. C., & Ahn, M. (2023). Review of public motor imagery and execution datasets in brain-computer interfaces. [Frontiers in Human Neuroscience](https://www.proquest.com/docview/2792173802).
 * Xu, D., Tang, F., Li, Y., Zhang, Q., & Feng, X. (2023). An Analysis of Deep Learning Models in SSVEP-Based BCI: A Survey. Brain Sciences, 13(3), 483. [paper](https://www.mdpi.com/2076-3425/13/3/483)
 * Deny, P., & Choi, K. W. (2023) A Study on Graph Transformer-based Network for Brain-Computer Interface. [paper](https://journal-home.s3.ap-northeast-2.amazonaws.com/site/2023w/abs/0216-ZXZHY.pdf)
